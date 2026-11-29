@@ -1,6 +1,6 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-11-28T17:16:25.826Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":9},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":10},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":5},"liberal":{"ok":true,"count":4},"acad":{"ok":true,"count":7},"lib":{"ok":true,"count":6}};
+window.CRAWLED_AT = "2026-11-29T05:17:58.630Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":8},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":10},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":5},"liberal":{"ok":true,"count":4},"acad":{"ok":true,"count":7},"lib":{"ok":true,"count":5}};
 window.CRAWLED = [
  {
   "id": "ctl-152",
@@ -1599,61 +1599,6 @@ window.CRAWLED = [
   },
   "text": "첨부파일 :\n2026학년도 2학기 정보검색활용교육 포스터.jpg [ 1.95221 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'",
   "sub": "비교과·프로그램"
- },
- {
-  "id": "job-667",
-  "source": "official",
-  "board": "job",
-  "host": "진로취창업센터",
-  "title": "[공지] 꿈드림 리뉴얼 오픈 행사 안내",
-  "posted": "2026-08-31",
-  "pinned": true,
-  "link": {
-   "url": "https://job.eulji.ac.kr/index.html?menuno=4371",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "667",
-    "siteno": "285",
-    "no": "1173",
-    "page": "1",
-    "ztag": "rO0ABXQAMjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iMTE3MyIgc2tpbj0ibm90aWNlIj48L2NhbGw+"
-   }
-  },
-  "list": "https://job.eulji.ac.kr/index.html?menuno=4371",
-  "text": "🎉 꿈드림 리뉴얼 오픈 행사 신청\n새롭게 달라진 꿈드림, 직접 이용해보세요!\n진로·취창업센터의 학생 중심 공간 ‘꿈드림’이 새롭게 단장하여 오픈합니다.\n🎁 리뉴얼 오픈 기념! 선착순 100명에게 굿즈를 드립니다.\n[📌 꿈드림 리뉴얼 오픈 행사]\n-일시: 2026. 9. 9.(수) 9:00 / 13:00 / 17:00 중 택 1\n※ 각 타임별 30~40분 진행\n-장소: 성남캠퍼스 창의관 303호 꿈드림\n-대상: 재학생\n-내용: 리뉴얼 공간 이용 및 진로·취업 지원서비스 안내\n-혜택: 선착순 100명 리뉴얼 오픈 기념 굿즈 증정\n※ 굿즈는 신청자 중 선착순 100명에게 제공됩니다.\n※ 굿즈 수령을 위해 행사 당일 꿈드림 방문 및 본인 확인이 필요합니다.",
-  "date": "2026-09-09",
-  "place": "성남캠퍼스 창의관 303호 꿈드림",
-  "sub": "일반 공지"
- },
- {
-  "id": "lib-NGRiMmU0MDJmQzYwMTFuYlU0ZUpuUDRGUlZpNjAxMkRCMw==",
-  "source": "official",
-  "board": "lib",
-  "host": "학술정보원",
-  "title": "2026학년도 2학기 도서관 문화 프로그램 안내",
-  "posted": "2026-08-31",
-  "campus": "\"_tscCmtKeyNum_\"",
-  "pinned": false,
-  "link": {
-   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYlU0ZUpuUDRGUlZpNjAxMkRCMw%3D%3D",
-   "method": "GET"
-  },
-  "text": "안녕하세요. 학술정보원입니다.\n2026학년도 2학기 도서관 문화 프로그램 안내드립니다.\n1) EU-Reader Awards\n-대상 : 재학생 (성남, 대전, 의정부)\n*전년도·26학년도 1학기 수상자 및 휴학생 제외\n-통계기간 : 2026년 9월 1일 (화)~2026년 11월 30일 (월)\n-내용 : 통계 기간 동안 단행본, 전자책 대출해서 읽고 만족도 조사에 참여한 3캠 합산 최다 대출자 10명 총장명의 상장 및 문화상품권 시상\n*당일 대출·반납 건 및 동일도서 중복 대출 건 제외\n-시상: [단행본 부문] 7명(최우수상 1명, 우수상 2명, 장려상 4명) , [전자책 부문] 3명(최우수상 1명, 우수상 1명, 장려상 1명)\n*시상식 일정 별도 안내\n- 만족도 조사 참여: 바로 가기\n2) 독서 챌린지\n-대상 : 재학생 (성남, 대전, 의정부)\n-기간 : 2026년 9월 1일 (화)~2026년 10월 31일 (토)\n-내용 : 선정 도서를 읽고 구글폼에 독후감 작성 및 제출 (*독후감 1,500자 이내로 작성)\n-경품 : 참가자 전원 마일리지 10점 지급(제출건수와 무관) / 베스트 독후감 당첨 시 맘스터치 쿠폰 증정\n★ 2026-2 독서 챌린지 공지사항 바로가기\n3) 연체 Zero 이벤트\n1. 데스크에서 연체도서 반납 후 이벤트 참여 명단 작성 (이전에 반납한 경우 명단만 작성)",
-  "date": "2026-09-01",
-  "dateEnd": "2026-10-31",
-  "mileage": 10,
-  "periods": [
-   {
-    "start": "2026-09-01",
-    "end": "2026-11-30"
-   },
-   {
-    "start": "2026-09-01",
-    "end": "2026-10-31"
-   }
-  ],
-  "sub": "공모전"
  },
  {
   "id": "innov-1324",
