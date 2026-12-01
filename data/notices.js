@@ -1,7 +1,215 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-11-30T21:49:55.878Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":9},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":5},"liberal":{"ok":true,"count":4},"acad":{"ok":true,"count":8},"lib":{"ok":true,"count":2}};
+window.CRAWLED_AT = "2026-12-01T13:58:41.426Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":7},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":5},"liberal":{"ok":true,"count":4},"acad":{"ok":true,"count":9},"lib":{"ok":true,"count":2}};
 window.CRAWLED = [
+ {
+  "id": "intl-556",
+  "source": "official",
+  "board": "intl",
+  "host": "국제교류팀",
+  "title": "2026학년도 겨울학기 국제어학 프로그램(EAC) 수강모집 안내",
+  "posted": "2026-12-01",
+  "pinned": true,
+  "link": {
+   "url": "https://eulji.ac.kr/international/index.html?menuno=4856",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "556",
+    "siteno": "300",
+    "no": "1238",
+    "page": "1",
+    "ztag": "rO0ABXQAMjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iMTIzOCIgc2tpbj0ibm90aWNlIj48L2NhbGw+"
+   }
+  },
+  "list": "https://eulji.ac.kr/international/index.html?menuno=4856",
+  "text": "국제어학 프로그램 EAC (구ELP) 수강모집 안내\n1. 대 상: 외국어능력 향상 및 외국어분야 졸업인증제 대체희망자\n2. 신청방법: 링크접속\n(https://form.naver.com/response/DviF4AJ8033) &rarr; 수강신청하기\n3. 이수기준: 반배정을 위한 레벨테스트 응시 + 종강테스트 응시 + 출석률 80% 이상\n4. 수 강 료: EAC(단기과정) 20만원\n5. 신청기간: 11.30(월)~12.22(화) 16:00까지(EAC+과정은 신청마감)\n6. 수업기간: 12.22(화)~1.6(수) / 일 4.5시간/45시간\n7. 이수관련 증빙자료 제출 절차\n■ 22학년도 입학생부터: 본인이 직접 EIS 업로드\n■ 21학년도 입학생까지: 이수증 발급 &rarr; 국제교류팀 이메일(inter@eulji.ac.kr)로 이수증 제출\n8. 졸업인증 및 기타 안내\n■ 22학년도 입학생부터: EAC 한 개 과정 이수(수료)하면 외국어분야 졸업인증 대체가능\n■ 21학년도 입학생까지: EAC 두 개 과정 이수(수료)하면 외국어분야 졸업인증 대체가능\n※ 과거 ELP를 한개 강좌 이수했을 경우 EAC 한개 과정만 이수하면 외국어분야 졸업인증 대체가능\n9. 마일리지 장학금\n■ EAC(단기과정) 수료자에게 마일리지 50점 지급\n※ 정규학기 재학생에게만 마일리지 장학금이 지급되며 휴학생, 정규학기 초과자, 수료생 등은 마일리지 장학금이 지급되지 않습니다.\n10. 주의사항\n■ 본 강좌는 Zoom Live수업으로 녹화강의도 제공되고 있음\n■ 녹화강의 수강 후 별도의 방법으로 수강하였음을 인증해야함\n■ 2026.1.20(수) 16:00까지 이수증 제출\n11. 환불\n※ 환불은 신청 후 약 1~2주 내외 소요됩니다.\n■ 어학상담실(031-740-7517)로 환불문의 시 신청양식 발송\n■ 환불규정\nEAC과정(단기)\n- 개강일 전: 전액환불\n- 개강 ~ 수업시간1/3 이전: 2/3 환불(개강일 포함)\n- 수업시간1/3~수업시간1/2까지: 1/2 환불\n- 수업시간 1/2경과: 미환불\n12. 문의처 : 자세한 사항은 어학상담실(031-740-7517)로 연락하거나 붙임 홍보물을 참고해주세요.",
+  "deadline": "2026-12-22",
+  "mileage": 50,
+  "periods": [
+   {
+    "start": "2026-11-30",
+    "end": "2026-12-22"
+   },
+   {
+    "start": "2026-12-22",
+    "end": "2027-01-06"
+   },
+   {
+    "start": "2027-01-03",
+    "end": "2027-01-02"
+   }
+  ],
+  "sub": "비교과·프로그램"
+ },
+ {
+  "id": "counsel-198",
+  "source": "official",
+  "board": "counsel",
+  "host": "인권센터",
+  "title": "[인권센터] 11월 M.V.P. 프로그램 운영 결과",
+  "posted": "2026-12-01",
+  "pinned": false,
+  "link": {
+   "url": "https://counsel.eulji.ac.kr/?menuno=4056",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "198",
+    "siteno": "286",
+    "no": "860",
+    "page": "1",
+    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODYwIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
+   }
+  },
+  "list": "https://counsel.eulji.ac.kr/?menuno=4056",
+  "text": "을지대학교 인권센터에서는 2026년 11월 재학생들을 대상으로 M.V.P. 프로그램을 실시했습니다.\n구체적으로, '나의 미루기 행동 이해 및 변화 집단상담'을 실시했습니다.\n캠퍼스\n일시\n장소\n세부내용\n참여인원\n만족도\n성남캠퍼스\n2026.11.12.(목) 15:00-17:00\n창의관 304호\n미루기 행동에 대한 이론 이해를 바탕으로 개인별 심리적 원인 탐색 후 맞춤 행동 변화 방안 학습(1팀)\n12명\n4.90점\n박애관 505호\n미루기 행동에 대한 이론 이해를 바탕으로 개인별 심리적 원인 탐색 후 맞춤 행동 변화 방안 학습(2팀)\n11명\n4.90점\n의정부캠퍼스\n2026.11.12.(목) 13:00-15:00\n일현관 734호\n미루기 패턴에 대한 기제 탐색 후 '마이크로 스텝', '사전 실패분석' 기법 학습 및 적용\n10명\n4.90점\n본 프로그램을 통해 성남 및 의정부캠퍼스에서는 위와 같은 결과를 도출했습니다.\n<성남캠퍼스 1팀>\n<성남캠퍼스 2팀>\n<의정부캠퍼스>",
+  "sub": "비교과·프로그램"
+ },
+ {
+  "id": "counsel-197",
+  "source": "official",
+  "board": "counsel",
+  "host": "인권센터",
+  "title": "[인권센터] 9월 Brand U(Ⅰ)프로그램 운영 결과",
+  "posted": "2026-12-01",
+  "pinned": false,
+  "link": {
+   "url": "https://counsel.eulji.ac.kr/?menuno=4056",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "197",
+    "siteno": "286",
+    "no": "860",
+    "page": "1",
+    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODYwIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
+   }
+  },
+  "list": "https://counsel.eulji.ac.kr/?menuno=4056",
+  "text": "을지대학교 인권센터에서는 2026년 9월 재학생들을 대상으로 Brand U(Ⅰ) 프로그램을 실시했습니다.\n구체적으로 성남에서는 '자기이해를 통한 1~2학년 대상 진로탐색 집단상담'을, 의정부에서는 'MBTI로 발견하는 나의 진로 사용설명서 집단프로그램'을 실시했습니다.\n캠퍼스\n일시\n장소\n세부내용\n참여인원\n만족도\n성남캠퍼스\n2026. 9. 15.(화) 15:00~17:00\n창의관 304호\n4가지 성격강점 축을 바탕으로 자신의 강점과 가치를 탐색하여 진로 구체화(1학년)\n8명\n4.38점\n본관 408호\n3가지 관점에 따른 진로 계획을 바탕으로 진로 가치관 탐색과 진로 방향성 구성(2학년)\n8명\n4.08점\n의정부캠퍼스\n2026. 9. 3.(목) 10:15~12:15\n일현관 204호\n특강을 통한 자신의 MBTI 성격유형에 적합한 업무 및 진로 환경을 이해하고 진로 방향 구체화 활동\n63명\n4.57점\n본 프로그램을 통해 성남 및 의정부캠퍼스에서는 위와 같은 결과를 도출했습니다.\n<성남캠퍼스 1학년>\n<성남캠퍼스 2학년>\n<의정부캠퍼스>",
+  "sub": "비교과·프로그램"
+ },
+ {
+  "id": "counsel-196",
+  "source": "official",
+  "board": "counsel",
+  "host": "인권센터",
+  "title": "[인권센터] 2026년도 통합수료식 운영 결과",
+  "posted": "2026-12-01",
+  "pinned": false,
+  "link": {
+   "url": "https://counsel.eulji.ac.kr/?menuno=4056",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "196",
+    "siteno": "286",
+    "no": "860",
+    "page": "1",
+    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODYwIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
+   }
+  },
+  "list": "https://counsel.eulji.ac.kr/?menuno=4056",
+  "text": "안녕하세요, 인권센터입니다.\n2026년도 제 1회 통합수료식 운영 결과 안내드립니다 :)\n통합수료식은 수료식과 공모전 시상식이 함께 진행되며 각 프로그램의 참여자들이 모여 서로의 참여 경험을 공유할 수 있는 프로그램입니다.\n1. 참여인원: 총 60명\n2. 만족도 점수: 총 4.70점\n3. 일정: 2026.11.16.(월), 17시-18시\n4. 세부내용\n장소\n세부내용\n성남: 을지관 8층 제1회의실\n의정부: 일현관 8층 제1회의실\n· Post U 진로심리공모전 시상식\n·수료증 전달식\n·인권센터 역할, 프로그램 소개 및 자료집 배부\n·인권센터 프로그램 참여자 소감발표",
+  "sub": "공모전"
+ },
+ {
+  "id": "counsel-195",
+  "source": "official",
+  "board": "counsel",
+  "host": "인권센터",
+  "title": "[인권센터] Post U 공모전 프로그램 운영 결과",
+  "posted": "2026-12-01",
+  "pinned": false,
+  "link": {
+   "url": "https://counsel.eulji.ac.kr/?menuno=4056",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "195",
+    "siteno": "286",
+    "no": "860",
+    "page": "1",
+    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODYwIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
+   }
+  },
+  "list": "https://counsel.eulji.ac.kr/?menuno=4056",
+  "text": "안녕하세요, 인권센터입니다.\n2026년도 Post U 공모전 운영 결과 안내드립니다 :)\nPost U는 진로와 관련된 수기와 사진 작품을 내는 공모전입니다.\n1. 수상자: 총 14명\n2. 수상내역\n수상부문\n시상\n인원\n진로수기공모전\n대상\n최우수상\n우수상\n1명\n2명\n2명\n힐링포토다이어리\n대상\n최우수상\n우수상\n인기상\n1명\n2명\n2명\n4명",
+  "sub": "공모전"
+ },
+ {
+  "id": "counsel-194",
+  "source": "official",
+  "board": "counsel",
+  "host": "인권센터",
+  "title": "[인권센터] With U 멘토링프로그램 운영 결과",
+  "posted": "2026-12-01",
+  "pinned": false,
+  "link": {
+   "url": "https://counsel.eulji.ac.kr/?menuno=4056",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "194",
+    "siteno": "286",
+    "no": "860",
+    "page": "1",
+    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODYwIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
+   }
+  },
+  "list": "https://counsel.eulji.ac.kr/?menuno=4056",
+  "text": "안녕하세요, 인권센터입니다.\n2026년도 With U 멘토링 프로그램 운영 결과 안내드립니다 :)\nWith U는 2학년 이상의 멘토와 편입생, 전과생, 복학생 등의 멘티가 1:1 짝꿍이 되어 멘토링 활동을 하는 프로그램입니다.\n본 프로그램은 1학기 의정부캠퍼스, 2학기 성남캠퍼스에서 진행됩니다.\n1. 참여인원: 의정부 캠퍼스 12명, 성남 캠퍼스 40명\n2. 만족도 점수: 총 4.81점\n3. 세부내용\n구 분\n세 부 내 용\n프로그램 OT\n·멘토-멘티 매칭\n·프로그램 안내 및 활동 소개\n멘토링 활동 진행\n총 3회 멘토링 활동 진행 및 활동보고서 제출\n수료식\n캠퍼스 별 수료식 진행 및 만족도 조사 실시",
+  "sub": "비교과·프로그램"
+ },
+ {
+  "id": "counsel-193",
+  "source": "official",
+  "board": "counsel",
+  "host": "인권센터",
+  "title": "[인권센터] Grow U 진로프로그램 운영 결과",
+  "posted": "2026-12-01",
+  "pinned": false,
+  "link": {
+   "url": "https://counsel.eulji.ac.kr/?menuno=4056",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "193",
+    "siteno": "286",
+    "no": "860",
+    "page": "1",
+    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODYwIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
+   }
+  },
+  "list": "https://counsel.eulji.ac.kr/?menuno=4056",
+  "text": "안녕하세요, 인권센터입니다.\n2026년도 2학기 Grow U 진로프로그램 운영 결과 안내드립니다 :)\nGrow U는 1:1 심리검사 및 해석상담부터 진로특강, 진로포트폴리오까지 진행되는 프로그램입니다.\n1. 참여인원: 총 37명\n2. 만족도 점수: 총 4.46점\n3. 세부내용\n일 정\n세 부 내 용\n26.6.29.(월)-9.29.(화)\n1차 활동 1:1 심리검사 실시 및 해석상담 진행\n26.9.8.(화)\n2차 활동 진로특강 진행\n주제: ‘내 전공, 업데이트 하시겠습니까?’-AI 시대 전공 확장법-\n26.9.14.(월)-10.30.(금)\n3차 활동 진로포트폴리오 제출\n26.11.16.(월)\n통합 수료식",
+  "sub": "비교과·프로그램"
+ },
+ {
+  "id": "acad-1093",
+  "source": "official",
+  "board": "acad",
+  "host": "학사 공지",
+  "title": "AI 및 정보·통신 첨단기기 활용 부정행위 방지 및 공정한 평가를 위한 AI 활용 수칙",
+  "posted": "2026-12-01",
+  "pinned": true,
+  "link": {
+   "url": "https://eulji.ac.kr/renewal/index.html?menuno=3160",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "1093",
+    "siteno": "194",
+    "no": "568",
+    "page": "1",
+    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTY4IiBza2luPSJub3RpY2UiPjwvY2FsbD4="
+   }
+  },
+  "list": "https://eulji.ac.kr/renewal/index.html?menuno=3160",
+  "text": "",
+  "sub": "학사"
+ },
  {
   "id": "job-679",
   "source": "official",
@@ -343,7 +551,7 @@ window.CRAWLED = [
   "host": "국제교류팀",
   "title": "2026년도 제4회 EU모의토익자가진단 프로그램 신청 안내",
   "posted": "2026-11-17",
-  "pinned": true,
+  "pinned": false,
   "link": {
    "url": "https://eulji.ac.kr/international/index.html?menuno=4856",
    "method": "POST",
@@ -685,32 +893,6 @@ window.CRAWLED = [
   "sub": "비교과·프로그램"
  },
  {
-  "id": "counsel-187",
-  "source": "official",
-  "board": "counsel",
-  "host": "인권센터",
-  "title": "대학생·유학생 마약류 예방교육 및 전문가 초청 세미나",
-  "posted": "2026-11-02",
-  "pinned": false,
-  "link": {
-   "url": "https://counsel.eulji.ac.kr/?menuno=4056",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "187",
-    "siteno": "286",
-    "no": "860",
-    "page": "1",
-    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODYwIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
-   }
-  },
-  "list": "https://counsel.eulji.ac.kr/?menuno=4056",
-  "text": "안녕하세요. 인권센터입니다.\n인권과 성평등 인식 향상을 위한 인권센터 G.V.P. 프로그램으로 '보건·사회 정책과 건강권'을 주제로 온라인 교육을 진행합니다. 국가인권위원회에서 제작한 영상을 시청하시고 '건강권' 의식 향상에 도움을 얻으시길 바랍니다.\n<대학생·유학생 마약류 예방교육 및 전문가 초청 세미나>\n-내용: ‘마약류의 이해 및 국내유통 동향’ 특강 및 토론회\n-일시: 11.9.(월) 14:00~16:00\n-대상: 성남캠퍼스 재학생\n-장소: 박애관 505호\n-신청: https://forms.gle/r6F6rKVtWRtHf2em8\n-문의: 031-740-7541\n많은 관심과 참여를 바랍니다 :)",
-  "date": "2026-11-09",
-  "place": "박애관 505호",
-  "sub": "비교과·프로그램"
- },
- {
   "id": "job-673",
   "source": "official",
   "board": "job",
@@ -744,32 +926,6 @@ window.CRAWLED = [
   "sub": "비교과·프로그램"
  },
  {
-  "id": "counsel-186",
-  "source": "official",
-  "board": "counsel",
-  "host": "인권센터",
-  "title": "[성남캠퍼스] 2026년 M.V.P. '시간관리' 집단상담 안내",
-  "posted": "2026-10-29",
-  "pinned": false,
-  "link": {
-   "url": "https://counsel.eulji.ac.kr/?menuno=4056",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "186",
-    "siteno": "286",
-    "no": "860",
-    "page": "1",
-    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODYwIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
-   }
-  },
-  "list": "https://counsel.eulji.ac.kr/?menuno=4056",
-  "text": "안녕하세요. 인권센터 학생생할상담실입니다. 2026년 2학기 나의 미루기 패턴 이해와 행동 변화를 위한 집단상담 참여자를 모집하고 있습니다.\n✅ 제목: 미루는 나에서 시작하는 나로 - 나의 미루기 패턴 이해와 행동 변화를 위한 집단상담\n✅ 일시: 2026. 11. 12.(목) 15:00~17:00\n✅ 신청대상: 성남캠퍼스 학생\n✅ 신청방법: 구글폼 신청(https://forms.gle/FDGzi1sytUqc7Yya6)\n✅ 신청기간: 15명 선착순 모집 완료 시까지(선정 시 개별 연락)\n✅ 참여혜택\n- 마일리지 20점 & 맛있는 간식\n- 비교과 인재인증(H 영역)\n✅ 문의: 031)740-7540\n미루는 습관 개선을 통해 적응적인 대학생활을 희망하는 학생 여러분의 많은 관심과 참여를 기다리겠습니다!",
-  "date": "2026-11-12",
-  "mileage": 20,
-  "sub": "비교과·프로그램"
- },
- {
   "id": "liberal-212",
   "source": "official",
   "board": "liberal",
@@ -793,30 +949,6 @@ window.CRAWLED = [
   "text": "「제13회 EU 교양 교과목 제안대회」공고\n을지대학교 교양학부는 교양 교과목에 대한 학생 여러분의 의견을 청취하여 학생들이 원하는 교양교과목을 개발하고자 ‘제13회 EU 교양교과목 제안대회’를 실시합니다. 을지대학교 교양교육의 목표인 인성, 소통능력, 창의성을 달성할 수 있는 교양교과목의 개발을 위하여 학생들의 많은 관심과 참여를 부탁드립니다.\n2026년 10월 13일\n교양학부장\n1. 추진배경 및 목표\n◦ 교양교육에 대한 학생의 요구를 반영한 교양 교과목 개발 및 운영 필요\n◦ 대학 핵심역량 증진을 비롯한 4차 산업혁명 및 대학특성화 방향 등을 고려한신규 교양교과목을 지속적으로 개발하여 학생들에게 보다 다양한 교양교과목 제공이 필요\n2. 공모 분야\n◦ 핵심영역 교양교과목 : 교양교육의 본령인 자유학예교육으로서 인간·자연·세계에 대한 통합적인 시야를 함양할 수 있는 교과목\n- 영역 : ① 언어와 문학 ② 역사와 철학 ③ 사회와 경제\n④ 과학과 자연 ⑤ 문화와 예술\n◦ 일반영역 교양교과목 : 다양한 영역의 활동과 지적성취를 경험함으로써 사고형성 및 자기계발 역량을 배양할 수 있는 교과목\n- 영역 : ① H영역(인문소양) ② U영역(글로벌 역량) ③ M영역(창의·융합역량)\n④ A영역(봉사·헌신역량) ⑤ N영역(소통·협업역량)\n※ 기존 교양 교과목과 유사하거나 전공성향이 강한 교과목은 지양함.\n3. 참가 대상\n◦ 을지대학교 재학 중인 학부생(개인 또는 팀 5명 이내 참가 가능)\n※ 휴학생, 학사학위취득유예생 참여 불가\n4. 참가 방법\n◦ 제출 기간 : ~ 2026.11. 18.(수) 18:00 까지\n◦ 제출 방법 : 이메일(euedu@eulji.ac.kr)로 자료 첨부 제출 (유의사항 참고)\n제출자료\n제출양식\n제출 유의사항\n참가신청서 및\n교양 교과목 제안서\n【붙임1】\n이메일 제목 : 교양 교과목 제안대회 참가 신청서 제출(이름)\n- 작성한 참가신청서 및 교양 교과목 제안서 필수 첨부\n※팀으로 지원할 경우, 이메일 제목에 대표자의 이름으로 작성\n◦ 기타 사항\n- 복수 참가 불가능(개인당 1건(과목)으로 제한)\n- 참고자료 또는 타 대학 사례를 활용한 경우에 반드시 출처 표기\n- 교내 인프라(수강인원, 강의실, 시설물 등) 현황을 고려하여 제안서 작성\n- 공모전 결과에 따른 수상작의 교과목 개발여부는 교양교육과정위원회의 심의를 거쳐 결정\n5. 공모작 심사\n◦ 심사위원(교양교육 전문가)에 의한 서면 심사\n◦ 심사방법 : 아래의 5가지의 항목에 대하여 각 심사위원의 평가점수의 합산 값에서 고득점을 얻은 순으로 공모작 선정\n항목\n심사 내용\n배점\n보편성\n교과목의 주제 및 내용이 교양 교과목으로서 보편적인 범용성을 확보하고 있는가?\n20\n창의성\n제안내용이 참신하고, 기존 교과목과의 차별성이 있는가?\n20\n실현\n가능성\n제안내용이 현실적 여건을 고려하여 실제수업이 가능한가?\n20\n구체성\n교과목에서 다루는 교육내용이 구체적이며, 세부 주제들의 내용이 유기적이고\n체계적으로 구성되어 있는가?\n20\n적합성\n최근 학생과 사회의 요구에 부합하는 내용으로서 대학의 인재상과",
   "deadline": "2026-11-18",
   "sub": "공모전"
- },
- {
-  "id": "counsel-184",
-  "source": "official",
-  "board": "counsel",
-  "host": "인권센터",
-  "title": "[경찰청] '신고는, 함께하는 시작입니다' 폭력범죄 예방 웹드라마",
-  "posted": "2026-10-20",
-  "pinned": false,
-  "link": {
-   "url": "https://counsel.eulji.ac.kr/?menuno=4056",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "184",
-    "siteno": "286",
-    "no": "860",
-    "page": "1",
-    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODYwIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
-   }
-  },
-  "list": "https://counsel.eulji.ac.kr/?menuno=4056",
-  "text": "안녕하세요. 양성평등상담실입니다.\n경찰청에서 제작한 폭력범죄 예방 및 사회적 약자 보호를 위한 영상을 공유합니다.\nㅇ제목: 신고는, 함께 하는 시작입니다.\nㅇ내용: 스토킹 피해자가 주변의 지지 속에 용기 내어 신고하고, 경찰의 신속한 대응과 보호조치를 통해 일상을 회복해 가는 과정을 담은 웹드라마\nㅇ링크: https://youtu.be/3G55XNUB04A?si=sQ6Zap3iwjw8nxg_",
-  "sub": "일반 공지"
  },
  {
   "id": "job-672",
@@ -848,30 +980,6 @@ window.CRAWLED = [
    }
   ],
   "sub": "일반 공지"
- },
- {
-  "id": "counsel-183",
-  "source": "official",
-  "board": "counsel",
-  "host": "인권센터",
-  "title": "[인권센터] EU 인권 서포터즈, 온라인 인권캠페인 퀴즈 이벤트",
-  "posted": "2026-10-19",
-  "pinned": false,
-  "link": {
-   "url": "https://counsel.eulji.ac.kr/?menuno=4056",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "183",
-    "siteno": "286",
-    "no": "860",
-    "page": "1",
-    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODYwIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
-   }
-  },
-  "list": "https://counsel.eulji.ac.kr/?menuno=4056",
-  "text": "을지대학교 인권센터입니다.\n2026년 EU 인권 서포터즈에서 인권캠페인을 위해 제작한 콘텐츠를 기반으로, 인권 OX 퀴즈 참여 이벤트를 진행합니다.\n인권캠페인 콘텐츠를 정독하시고, 인권 OX 퀴즈에 참여해주세요.\nㅇ참여기간: 2026년 10월 19일(월)~30일(금)\nㅇ참여혜택: 참여자 30명 추첨 기프티콘 제공\n*당첨자 추첨 및 기프티콘 발송은 11월 이후에 진행됩니다.\n- 링크: https://forms.gle/AsvuuC6NzVQaSGLZ8",
-  "sub": "공모전"
  },
  {
   "id": "counsel-182",
@@ -1104,30 +1212,6 @@ window.CRAWLED = [
    }
   ],
   "sub": "학사"
- },
- {
-  "id": "counsel-180",
-  "source": "official",
-  "board": "counsel",
-  "host": "인권센터",
-  "title": "[한국대학교육협의회] 대학(원)생 심리·정서 지원 방안에 관한 설문 조사",
-  "posted": "2026-09-22",
-  "pinned": false,
-  "link": {
-   "url": "https://counsel.eulji.ac.kr/?menuno=4056",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "180",
-    "siteno": "286",
-    "no": "860",
-    "page": "1",
-    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODYwIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
-   }
-  },
-  "list": "https://counsel.eulji.ac.kr/?menuno=4056",
-  "text": "안녕하세요, 인권센터입니다.\n한국대학교육협의회의 협조 요청으로 대학(원)생들의 심리 정서 실태를 파악하고, 실효성 있는 정책 방안을 마련하고자 설문 조사를 실시합니다.\n조사 대상: 전국 4년제 대학의 대학생 및 대학원생\n조사 기간: 2026년 9월 17일(목) &sim; 10월 5일(월)\n조사 내용: 대학(원)생 심리·정서 실태, 학생상담센터 프로그램 이용 현황과 인식\n조사 방법: 온라인 설문 (https://forms.gle/xSPeQ76R7XwbYNbn8)\n문 의 처: 박연복 정책연구팀 선임연구원 : 02-6919-3902, 904 / pyb12@kcue.or.kr\n대학(원)생들의 심리 정서적 현황 이해 및 교내 상담센터 서비스 향상을 위해 많은 관심과 참여 부탁드립니다.\n감사합니다.",
-  "sub": "비교과·프로그램"
  },
  {
   "id": "aac-18",
@@ -1494,100 +1578,6 @@ window.CRAWLED = [
   "list": "https://eulji.ac.kr/renewal/index.html?menuno=3160",
   "text": "네팔 재난 피해에 대한 위로와 연대 및 피해 현황 조사 안내\n최근 네팔 지역에서 발생한 대규모 산사태와 홍수로 인해 수많은 인명 및 물적 피해가 발생했다는 가슴 아픈 소식이 전해졌습니다.\n이번 자연재해로 목숨을 잃은 분들의 명복을 빌며, 큰 슬픔과 어려움을 겪고 계신 피해 지역 주민들과 유가족분들께 깊은 애도와 위로의 마음을 전합니다.\n우리 을지대학교는 국적을 넘어 하나의 공동체로서 유학 생활을 이어가고 있는 네팔 학생 여러분의 안위를 진심으로 걱정하고 있습니다. 먼 타국에서 고국의 갑작스러운 재난 소식을 접하고 불안함과 상심이 클 여러분 곁에 을지대학교가 늘 함께하겠습니다.\n대학에서는 이번 자연재해로 인해 피해를 입었거나 학업 및 학교생활에 어려움을 겪고 있는 네팔 유학생들의 현황을 파악하여 조력 방안을 마련하고자 합니다. 피해를 입은 학생께서는 아래 내용을 참고하여 피해상황을 소속 학과로 알려주시기 바랍니다.\n- 조사 대상: 본교 재학 중인 네팔 유학생 (학부 및 대학원생)\n- 조사 내용: 본인 및 현지 가족의 인명·물적 피해 여부, 학업/경제적 지원 필요사항 등\n- 참여 방법\n구분\n설문조사(영어)\n설문조사(네팔어)\n링크주소\nhttps://naver.me/5ECDIZrx\nhttps://naver.me/5Z1KZ0Y3\nQR코드\n고국의 가족과 친지들이 하루빨리 평온한 일상으로 복귀하기를 을지대학교 구성원 모두의 마음을 모아 기원합니다. 어려움이 있다면 주저하지 말고 학교의 문을 두드려 주시기 바랍니다.\n2026년 9월 4일\n을지대학교 교무혁신처장 배상\nSurvey on the Impact of the Disaster in Nepal: Support and Solidarity for Nepali Students\nWe are deeply saddened by the tragic loss of life and extensive damage caused by the recent severe landslides and flooding in Nepal.\nOur deepest condolences go to those who lost their lives in this devastating disaster and to their families. We also extend our heartfelt sympathy to everyone affected and to all those facing grief and hardship in the aftermath of this tragedy.\nAt Eulji University, we stand together as one community, united across borders, and are deeply concerned about the safety and well-being of our Nepali students.\nReceiving sudden and devastating news about a disaster in your home country while studying far from hom",
   "sub": "학사"
- },
- {
-  "id": "intl-549",
-  "source": "official",
-  "board": "intl",
-  "host": "국제교류팀",
-  "title": "2026년 하반기 GATE 프로그램 설명회 안내",
-  "posted": "2026-09-02",
-  "pinned": false,
-  "link": {
-   "url": "https://eulji.ac.kr/international/index.html?menuno=4856",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "549",
-    "siteno": "300",
-    "no": "1238",
-    "page": "1",
-    "ztag": "rO0ABXQAMjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iMTIzOCIgc2tpbj0ibm90aWNlIj48L2NhbGw+"
-   }
-  },
-  "list": "https://eulji.ac.kr/international/index.html?menuno=4856",
-  "text": "안녕하세요. 국제교류팀에서 안내해드립니다.\n2026년 하반기 GATE 프로그램에 대한 설명회가 온라인으로 진행될 예정이오니 관심있는 학생들의 많은 참여 바랍니다.\n① GATE(하와이) 프로그램\n● 일시\n- 1차: 9.15.(화) 오후 5시부터\n- 2차: 9.18(금) 오전 10시부터\n- 3차: 9.28(월) 오후 5시부터\n● 장소\n- 1차: 온라인(ZOOM)\n▷ https://us06web.zoom.us/j/87439034306pwd=ArsRzIOVaxibzTuaOXXHW27akeWPVR.1\n▷ 회의 ID: 874 3903 4306\n▷ 암호: 239586\n- 2차: 온라인(ZOOM)\n▷https://us06web.zoom.us/j/84233723772pwd=OarGsvA5G0CGkHJH5OHzG38aaQWhRq.1\n▷회의 ID: 842 3372 3772\n▷암호: 959942\n- 3차: 온라인(ZOOM)\n▷ https://us06web.zoom.us/j/87439267962pwd=rz2WF38S68XpilxMmehVOjaLYKcewK.1\n▷ 회의 ID: 874 3926 7962\n▷ 암호: 350010\n② GATE(호주) 프로그램\n● 일시\n- 1차: 9.15(화) 오후 4시부터\n- 2차: 9.18(금) 오전 11시부터\n- 3차: 9.28(월) 오후 6시부터\n● 장소\n- 1차: 온라인(ZOOM)\n▷ https://us06web.zoom.us/j/82355983102?pwd=U5zx7K4zP5evjgylScT4dqjA594sqE.1\n▷ 회의 ID: 823 5598 3102\n▷ 암호: 467853\n- 2차: 온라인(ZOOM)\n▷ https://us06web.zoom.us/j/83522622936?pwd=KaaUyrv3kQHCjabgmkalsjjEX6F2a7.1\n▷ 회의 ID: 835 2262 2936\n▷ 암호: 966191\n- 3차: 온라인(ZOOM)\n▷ https://us06web.zoom.us/j/86319035933pwd=02UEeLVDVZwXtWhbtiunlhVanOhqlG.1\n▷ 회의 ID: 863 1903 5933\n▷ 암호: 408340\n감사합니다.",
-  "sub": "비교과·프로그램"
- },
- {
-  "id": "intl-548",
-  "source": "official",
-  "board": "intl",
-  "host": "국제교류팀",
-  "title": "2026년 하반기 GATE(하와이) 프로그램 신청자 모집 안내",
-  "posted": "2026-09-02",
-  "pinned": false,
-  "link": {
-   "url": "https://eulji.ac.kr/international/index.html?menuno=4856",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "548",
-    "siteno": "300",
-    "no": "1238",
-    "page": "1",
-    "ztag": "rO0ABXQAMjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iMTIzOCIgc2tpbj0ibm90aWNlIj48L2NhbGw+"
-   }
-  },
-  "list": "https://eulji.ac.kr/international/index.html?menuno=4856",
-  "text": "안녕하세요. 국제교류팀에서는 다음과 같이 2026년 하반기 하와이 파견 프로그램 신청자를 모집하고 있습니다.\n많은 지원 바랍니다. (동계방학 3주 단기 프로그램)\n① 파견대학: 미국 하와이주립대학 웨스트오아후 캠퍼스\n* 홈페이지 https://westoahu.hawaii.edu/\n② 연수내용\n◦Job Shadowing\n- 내용: 전공관련 기업에서 실무연수 진행(근무방식이나 일정은 변동 가능)\n- 조건: 영어능력 및 전공 매칭 현황\n(영어능력 및 현지 기관 사정, 전공에 따라 Job Tour로 변동될 수 있음)\n◦Job Tour\n- 내용: 기관(방송국, 주의회 등) Tour + Cultural & Business 수업\n- 조건: 영어능력 및 학과 무관\n◦ (공통) 현지 학생들과의 Activities\n※ 위 내용은 현지상황에 따라 예고없이 변경될 수 있습니다.\n③ 파견기간: 2027. 1.21(목)~2.10(수) / 3주\n※ 하와이출발: 2.10(수), 한국도착: 2.11(목)\n④ 모집인원: 20명 내외\n⑤ 신청기간: 9.2(수)~9.30(수)까지 메일 도착분\n⑥ 지원내역\n- 참가자 1인 당 300만원 연수지원금 지급\n- 현지대학 수료증 발급\n- 마일리지 장학금 지급(예정)\n- 2027년 1학기 교양선택 2학점 인정(단, 휴학할 경우 휴학사유를 불문하고 불인정)\n※ 과거 동일 프로그램 참여 이력이 있는 학생의 경우 학점 불인정\n⑦ 지원자격(필수)\n- 본교에서 1학기 이상 등록하고 파견시점에 재학중인 자\n- 전체 재학기간 평점평균 2.0 이상인 자\n- 국제교류팀에서 진행하는 \"EU모의토익자가진단프로그램\"에 참여한 자\n※ 참여경력이 없을 경우 추후 진행예정인 \"EU모의토익자가진단프로그램\"참여 필수\n- 기타 해외여행에 결격사유가 없는 자\n⑧ 지원방법\n- 서류 작성 후 이메일 제출(inter@eulji.ac.kr)\n⑨ 기타\n- 반드시 공고문의 자세한 내용을 확인하세요!!\n- 문의: 성남캠퍼스 국제교류팀(을지관 506호 / 031-740-7419)\n감사합니다.",
-  "deadline": "2026-09-30",
-  "periods": [
-   {
-    "start": "2027-01-21",
-    "end": "2027-02-10"
-   },
-   {
-    "start": "2026-09-02",
-    "end": "2026-09-30"
-   }
-  ],
-  "sub": "장학·지원"
- },
- {
-  "id": "intl-547",
-  "source": "official",
-  "board": "intl",
-  "host": "국제교류팀",
-  "title": "2026년 하반기 GATE(호주) 프로그램 신청자 모집 안내",
-  "posted": "2026-09-02",
-  "pinned": false,
-  "link": {
-   "url": "https://eulji.ac.kr/international/index.html?menuno=4856",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "547",
-    "siteno": "300",
-    "no": "1238",
-    "page": "1",
-    "ztag": "rO0ABXQAMjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iMTIzOCIgc2tpbj0ibm90aWNlIj48L2NhbGw+"
-   }
-  },
-  "list": "https://eulji.ac.kr/international/index.html?menuno=4856",
-  "text": "안녕하세요. 국제교류팀에서는 다음과 같이 2026년 하반기 호주 파견 프로그램 신청자를 모집하고 있습니다.\n많은 지원 바랍니다. (17박 19일 단기 프로그램)\n① 파견대학: 호주 웨스턴 시드니 대학교 The College\n* 홈페이지 https://www.westernsydney.edu.au/\n② 연수내용\n◦ Integrated English class\n◦ Cultural Class\n◦ Company Visit\n◦ Careers Workshop\n※ 위 내용은 현지상황에 따라 예고없이 변경될 수 있습니다.\n③ 파견기간: 2027. 1.2(토)~1.20(수) / 17박 19일\n※ 한국출발: 1.2(토), 호주도착: 1.3(일)\n④ 모집인원: 30명 내외\n⑤ 신청기간: 9.2(수)~9.30(수)까지 메일 도착분\n⑥ 지원내역\n- 참가자 1인 당 300만원 연수지원금 지급\n- 현지대학 수료증 발급\n- 마일리지 장학금 지급(예정)\n- 2027년 1학기 교양선택 2학점 인정(단, 휴학할 경우 휴학사유를 불문하고 불인정)\n※ 과거 동일 프로그램 참여 이력이 있는 학생의 경우 학점 불인정\n⑦ 지원자격(필수)\n- 본교에서 1학기 이상 등록하고 파견시점에 재학중인 자\n- 전체 재학기간 평점평균 2.0 이상인 자\n- 국제교류팀에서 진행하는 \"EU모의토익자가진단프로그램\"에 참여한 자\n※ 참여경력이 없을 경우 추후 진행예정인 \"EU모의토익자가진단프로그램\"참여 필수\n- 기타 해외여행에 결격사유가 없는 자\n⑧ 지원방법\n- 서류 작성 후 이메일 제출(inter@eulji.ac.kr)\n⑨ 기타\n- 반드시 공고문의 자세한 내용을 확인하세요!!\n- 문의: 성남캠퍼스 국제교류팀(을지관 506호 / 031-740-7419)\n감사합니다.",
-  "deadline": "2026-09-30",
-  "periods": [
-   {
-    "start": "2027-01-02",
-    "end": "2027-01-20"
-   },
-   {
-    "start": "2026-09-02",
-    "end": "2026-09-30"
-   }
-  ],
-  "sub": "장학·지원"
  },
  {
   "id": "innov-1325",
