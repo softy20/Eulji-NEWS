@@ -1,7 +1,31 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-02T06:23:18.315Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":7},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":5},"liberal":{"ok":true,"count":4},"acad":{"ok":true,"count":9},"lib":{"ok":true,"count":2}};
+window.CRAWLED_AT = "2026-12-02T19:52:29.390Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":11},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":7},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":5},"liberal":{"ok":true,"count":4},"acad":{"ok":true,"count":9},"lib":{"ok":true,"count":4}};
 window.CRAWLED = [
+ {
+  "id": "job-680",
+  "source": "official",
+  "board": "job",
+  "host": "진로취창업센터",
+  "title": "[EU 진로역량강화 수요조사] 2026년도 프로그램 수요조사 안내",
+  "posted": "2026-12-02",
+  "pinned": true,
+  "link": {
+   "url": "https://job.eulji.ac.kr/index.html?menuno=4371",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "680",
+    "siteno": "285",
+    "no": "1173",
+    "page": "1",
+    "ztag": "rO0ABXQAMjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iMTE3MyIgc2tpbj0ibm90aWNlIj48L2NhbGw+"
+   }
+  },
+  "list": "https://job.eulji.ac.kr/index.html?menuno=4371",
+  "text": "[진로 취·창업센터]\nEU(이유) 있는 진로역량강화 프로그램 수요조사\n★참여자 중 추첨을 통해 한정판 굿즈를 선물로 드립니다★\n을지대학교 <진로 취·창업센터>에서 학생 여러분들의 의견을 듣고자 설문조사를 실시하고 있습니다.\n수요조사를 통해 ☆진로·취업·창업☆ 관련 프로그램 개선, 재학생 진로 맞춤 프로그램을 개발을 진행할 예정입니다.\n학생 여러분이 더욱 만족할 수 있는 프로그램을 운영하는 <진로 취·창업센터>가 될 수 있도록 소중한 의견 부탁 드립니다.\n해당 URL 혹은 포스터의 'QR코드'를 통하여 참여 가능합니다.\nhttps://forms.gle/eKgTgqfwYpbgy55Q6",
+  "sub": "비교과·프로그램"
+ },
  {
   "id": "counsel-199",
   "source": "official",
@@ -31,6 +55,22 @@ window.CRAWLED = [
    }
   ],
   "sub": "공모전"
+ },
+ {
+  "id": "lib-NGRiMmU0MDJmQzYwMTFuYjY0ZUtLUjRGUlZpNjAxMkRBZg==",
+  "source": "official",
+  "board": "lib",
+  "host": "학술정보원",
+  "title": "공지 등록 점검",
+  "posted": "2026-12-02",
+  "campus": "\"_tscCmtKeyNum_\"",
+  "pinned": false,
+  "link": {
+   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYjY0ZUtLUjRGUlZpNjAxMkRBZg%3D%3D",
+   "method": "GET"
+  },
+  "text": "공지 등록 점검입니다.",
+  "sub": "일반 공지"
  },
  {
   "id": "intl-556",
@@ -462,6 +502,22 @@ window.CRAWLED = [
   "list": "https://eulji.ac.kr/aac/index.html?menuno=7191",
   "text": "전공설계지원센터, 2026학년도 2학기 ‘EU-오픈클래스’ 프로그램 운영 워크숍 개최\n을지대학교 전공설계지원센터는 2026년 7월 22일(수), 박애관 505호 하이브리드 강의실에서 EU-오픈클래스 프로그램 운영 교수진을 대상으로 ‘2026학년도 2학기 EU-오픈클래스 프로그램 워크숍’을 개최했다.\n이번 워크숍에서는 EU-오픈클래스 프로그램의 운영 방향과 2026학년도 1학기 운영 결과를 공유하고, 2학기 프로그램의 세부 운영 계획 및 향후 추진 일정을 안내했다.\nEU-오픈클래스는 2025학년도 1학기부터 시행된 프로그램으로, 전공자율선택제 입학생을 비롯한 재학생들이 다양한 전공의 대표 교과목을 온라인으로 경험하며 자신의 적성과 관심에 맞는 전공을 탐색하고, 전공 선택에 필요한 정보를 얻을 수 있도록 지원하는 프로그램이다.\n2026학년도 1학기에는 총 13개 전공 및 소단위 전공의 교과목을 운영했으며, EU-오픈클래스Ⅰ(전공자율선택제 신입생 대상)의 이수율은 90.4%, EU-오픈클래스Ⅱ(재학생 대상)는 88.5%를 기록했다. 프로그램 만족도 역시 각각 4.25점과 4.53점(5점 만점)으로 나타나 학생들의 높은 관심과 참여를 확인할 수 있었다.\n특히 학생들의 만족도 조사와 개선 의견을 바탕으로 강의 영상 품질 및 수강 환경 개선, 교과목 확대, 프로그램 운영 방식 다양화 등 운영의 내실화를 위해 프로그램을 개선시키고 있다.\n2026학년도 2학기에는 학부 전공별 대표 교과목을 중심으로 총 25개 교과목을 운영한다. 기존 제작 강의 콘텐츠와 신규 강의 콘텐츠를 함께 활용하고, 사전 영상 제작과 수업 현장 촬영을 병행해 학생들에게 폭넓고 다채로운 학습 경험을 제공할 예정이다. 또한 LMS를 통한 온라인 강의 수강과 학사지도교수 멘토링을 연계하여 학생들이 다양한 전공을 탐색하고 자신의 적성과 관심에 맞는 전공을 체계적으로 설계할 수 있도록 지원할 계획이다.\n을지대학교 전공설계지원센터는 앞으로도 학생들이 다양한 전공을 경험하고 자신에게 적합한 진로와 전공을 주도적으로 설계할 수 있도록 EU-오픈클래스 프로그램을 지속적으로 운영해 나갈 계획이다.",
   "sub": "비교과·프로그램"
+ },
+ {
+  "id": "lib-NGRiMmU0MDJmQzYwMTFuYjY0ZUpuUDRGUlZpNjAxMkRBZg==",
+  "source": "official",
+  "board": "lib",
+  "host": "학술정보원",
+  "title": "[성남캠퍼스] 기말고사 기간 학술정보원 연장개관 안내(수정)",
+  "posted": "2026-11-23",
+  "campus": "\"_tscCmtKeyNum_\"",
+  "pinned": false,
+  "link": {
+   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYjY0ZUpuUDRGUlZpNjAxMkRBZg%3D%3D",
+   "method": "GET"
+  },
+  "text": "첨부파일 :\n기말고사 연장개관(수정).jpg [ 0.10484 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'",
+  "sub": "일반 공지"
  },
  {
   "id": "acad-1090",
