@@ -1,7 +1,37 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-01T13:58:41.426Z";
+window.CRAWLED_AT = "2026-12-02T06:23:18.315Z";
 window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":7},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":5},"liberal":{"ok":true,"count":4},"acad":{"ok":true,"count":9},"lib":{"ok":true,"count":2}};
 window.CRAWLED = [
+ {
+  "id": "counsel-199",
+  "source": "official",
+  "board": "counsel",
+  "host": "인권센터",
+  "title": "[인권센터] EU 업(UP) 서포터즈 프로그램 운영 결과",
+  "posted": "2026-12-02",
+  "pinned": false,
+  "link": {
+   "url": "https://counsel.eulji.ac.kr/?menuno=4056",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "199",
+    "siteno": "286",
+    "no": "860",
+    "page": "1",
+    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODYwIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
+   }
+  },
+  "list": "https://counsel.eulji.ac.kr/?menuno=4056",
+  "text": "을지대학교 인권센터입니다.\n의정부캠퍼스에서는 상담 및 심리학 기반의 독서모임을 한 후,\n이를 바탕으로 을지대 학우들에게 격려와 위로의 콘텐츠를 제작하는 EU 업(UP) 서포터즈 활동이 진행됐습니다.\n제작된 콘텐츠는 인권센터 홈페이지 커뮤니티-세미나행사 게시판과 인스타그램에서 보실 수 있습니다. (https://counsel.eulji.ac.kr/index.html?menuno=4062)\n총 9명의 서포터즈가 활동했으며,\n1학기에는 '격려'를 주제로 이기주 작가의 '마음의 주인'을 읽고, 3가지 카드뉴스를 제작하고,\n2학기에는 '위로'를 주제로 빅터 프랭클의 '죽음의 수용소에서'를 읽고, 3가지 카드뉴스를 제작했습니다.\n또한 서포터즈 일부는 1학기와 2학기 중 진행된 인권센터 홍보부스 활동을 도왔습니다.\n1. 참여인원 : 9명\n2. 활동기간 : 2026년 4월 7일 ~ 2026년 11월 16일\n2. 만족도 점수 : 4.78/5점",
+  "periods": [
+   {
+    "start": "2026-04-07",
+    "end": "2026-11-16"
+   }
+  ],
+  "sub": "공모전"
+ },
  {
   "id": "intl-556",
   "source": "official",
@@ -742,30 +772,6 @@ window.CRAWLED = [
   "date": "2026-11-19",
   "place": "일현관 734호 인권센터 세미나실",
   "mileage": 20,
-  "sub": "비교과·프로그램"
- },
- {
-  "id": "counsel-188",
-  "source": "official",
-  "board": "counsel",
-  "host": "인권센터",
-  "title": "[한국대학교육협의회] 대학(원)생 심리·정서 지원 방안에 관한 설문 조사(기간 연장)",
-  "posted": "2026-11-05",
-  "pinned": false,
-  "link": {
-   "url": "https://counsel.eulji.ac.kr/?menuno=4056",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "188",
-    "siteno": "286",
-    "no": "860",
-    "page": "1",
-    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODYwIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
-   }
-  },
-  "list": "https://counsel.eulji.ac.kr/?menuno=4056",
-  "text": "안녕하세요, 인권센터입니다.\n한국대학교육협의회의 협조 요청으로 대학(원)생들의 심리 정서 실태를 파악하고, 실효성 있는 정책 방안을 마련하고자 설문 조사를 실시합니다.\n조사 대상: 전국 4년제 대학의 대학생 및 대학원생\n조사 기간: 2026년 9월 17일(목) &sim; 11월 15일(일)\n조사 내용: 대학(원)생 심리·정서 실태, 학생상담센터 프로그램 이용 현황과 인식\n조사 방법: 온라인 설문 (https://forms.gle/xSPeQ76R7XwbYNbn8)\n문 의 처: 정책연구팀 박연복 선임연구원 : 02-6919-3902, 904 / pyb12@kcue.or.kr\n대학(원)생들의 심리 정서적 현황 이해 및 교내 상담센터 서비스 향상을 위해 많은 관심과 참여 부탁드립니다.\n감사합니다.",
   "sub": "비교과·프로그램"
  },
  {
