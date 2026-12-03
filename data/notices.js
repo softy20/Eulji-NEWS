@@ -1,6 +1,6 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-02T19:52:29.390Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":11},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":7},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":5},"liberal":{"ok":true,"count":4},"acad":{"ok":true,"count":9},"lib":{"ok":true,"count":4}};
+window.CRAWLED_AT = "2026-12-03T10:52:18.290Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":11},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":6},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":5},"liberal":{"ok":true,"count":4},"acad":{"ok":true,"count":8},"lib":{"ok":true,"count":4}};
 window.CRAWLED = [
  {
   "id": "job-680",
@@ -1580,66 +1580,6 @@ window.CRAWLED = [
   "list": "https://liberal.eulji.ac.kr/?menuno=3273",
   "text": "안녕하세요.\n교양학부입니다.\n교육부와 한국대학교육협의회에서는 대학 구성원의 책임 있고 윤리적인 인공지능(AI) 활용을 지원하기 위하여, 「대학 AI 활용 윤리 가이드라인」을 마련하여 배포하였습니다.\n교수자, 학생 여러분께서는 AI를 활용한 학습, 과제, 연구 수행시 가이드라인을 참고하여 올바른 AI 활용 문화 조성에 동참하여 주시기 바랍니다.\n붙임 대학 AI 활용 윤리 가이드라인 1부. 끝.",
   "sub": "일반 공지"
- },
- {
-  "id": "intl-550",
-  "source": "official",
-  "board": "intl",
-  "host": "국제교류팀",
-  "title": "2026년도 제3회 EU모의토익자가진단 프로그램 신청 안내",
-  "posted": "2026-09-04",
-  "pinned": false,
-  "link": {
-   "url": "https://eulji.ac.kr/international/index.html?menuno=4856",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "550",
-    "siteno": "300",
-    "no": "1238",
-    "page": "1",
-    "ztag": "rO0ABXQAMjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iMTIzOCIgc2tpbj0ibm90aWNlIj48L2NhbGw+"
-   }
-  },
-  "list": "https://eulji.ac.kr/international/index.html?menuno=4856",
-  "text": "안녕하세요, 을지대학교 국제교류팀에서는 아래와 같이 <2026년도 제3회 EU 모의토익 자가진단 프로그램>을 시행하오니 많은 참여바랍니다.\n1. 신청일시: 9.4(금)~9.18(금) 16:00까지\n2. 시험일시: 9.22(화)~9.23(수) 00:00~23:59까지\n3. 시험방식: 비대면 온라인시험\n4. 응 시 료: 10,000원\n5. 참가혜택: 응시자에게 마일리지 장학금 10점(=15,000원) 지급(환불자, 미응시자는 마일리지 미지급)\n6. 기한 내 1회 응시/재응시 불가\n7. 환불신청\n⦁환불신청은 9.18(금) 오후 4시까지 신청 가능하며 이후에는 신청이 불가합니다.\n⦁환불은 시험 종료 후 일괄 처리되므로 입금 전 신중히 고려하기 바랍니다.\n⦁환불 신청자는 ☎031.740.7517로 문의하면 신청양식 발송\n◆ 주의사항: 3.31(화) 오후 4시까지 납부해야 접수가 완료되며,\n반드시 신청자 본인 이름과 학부를 기입해 응시료 입금바랍니다.\n※ 신청만 하고 기한 내 응시료를 납부하지 않을 경우 신청이 취소됩니다.",
-  "deadline": "2026-09-18",
-  "mileage": 10,
-  "periods": [
-   {
-    "start": "2026-09-04",
-    "end": "2026-09-18"
-   },
-   {
-    "start": "2026-09-22",
-    "end": "2026-09-23"
-   }
-  ],
-  "sub": "장학·지원"
- },
- {
-  "id": "acad-1084",
-  "source": "official",
-  "board": "acad",
-  "host": "학사 공지",
-  "title": "네팔 재난 피해에 대한 위로와 연대 및 피해 현황 조사 안내(Survey on the Impact of the Disaster in Nepal: Support and Solidarity for Nepali Students)",
-  "posted": "2026-09-04",
-  "pinned": false,
-  "link": {
-   "url": "https://eulji.ac.kr/renewal/index.html?menuno=3160",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "1084",
-    "siteno": "194",
-    "no": "568",
-    "page": "1",
-    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTY4IiBza2luPSJub3RpY2UiPjwvY2FsbD4="
-   }
-  },
-  "list": "https://eulji.ac.kr/renewal/index.html?menuno=3160",
-  "text": "네팔 재난 피해에 대한 위로와 연대 및 피해 현황 조사 안내\n최근 네팔 지역에서 발생한 대규모 산사태와 홍수로 인해 수많은 인명 및 물적 피해가 발생했다는 가슴 아픈 소식이 전해졌습니다.\n이번 자연재해로 목숨을 잃은 분들의 명복을 빌며, 큰 슬픔과 어려움을 겪고 계신 피해 지역 주민들과 유가족분들께 깊은 애도와 위로의 마음을 전합니다.\n우리 을지대학교는 국적을 넘어 하나의 공동체로서 유학 생활을 이어가고 있는 네팔 학생 여러분의 안위를 진심으로 걱정하고 있습니다. 먼 타국에서 고국의 갑작스러운 재난 소식을 접하고 불안함과 상심이 클 여러분 곁에 을지대학교가 늘 함께하겠습니다.\n대학에서는 이번 자연재해로 인해 피해를 입었거나 학업 및 학교생활에 어려움을 겪고 있는 네팔 유학생들의 현황을 파악하여 조력 방안을 마련하고자 합니다. 피해를 입은 학생께서는 아래 내용을 참고하여 피해상황을 소속 학과로 알려주시기 바랍니다.\n- 조사 대상: 본교 재학 중인 네팔 유학생 (학부 및 대학원생)\n- 조사 내용: 본인 및 현지 가족의 인명·물적 피해 여부, 학업/경제적 지원 필요사항 등\n- 참여 방법\n구분\n설문조사(영어)\n설문조사(네팔어)\n링크주소\nhttps://naver.me/5ECDIZrx\nhttps://naver.me/5Z1KZ0Y3\nQR코드\n고국의 가족과 친지들이 하루빨리 평온한 일상으로 복귀하기를 을지대학교 구성원 모두의 마음을 모아 기원합니다. 어려움이 있다면 주저하지 말고 학교의 문을 두드려 주시기 바랍니다.\n2026년 9월 4일\n을지대학교 교무혁신처장 배상\nSurvey on the Impact of the Disaster in Nepal: Support and Solidarity for Nepali Students\nWe are deeply saddened by the tragic loss of life and extensive damage caused by the recent severe landslides and flooding in Nepal.\nOur deepest condolences go to those who lost their lives in this devastating disaster and to their families. We also extend our heartfelt sympathy to everyone affected and to all those facing grief and hardship in the aftermath of this tragedy.\nAt Eulji University, we stand together as one community, united across borders, and are deeply concerned about the safety and well-being of our Nepali students.\nReceiving sudden and devastating news about a disaster in your home country while studying far from hom",
-  "sub": "학사"
  },
  {
   "id": "innov-1325",
