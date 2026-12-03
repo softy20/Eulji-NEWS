@@ -1,5 +1,5 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-03T10:52:18.290Z";
+window.CRAWLED_AT = "2026-12-03T23:27:15.372Z";
 window.CRAWL_STATUS = {"job":{"ok":true,"count":11},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":6},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":5},"liberal":{"ok":true,"count":4},"acad":{"ok":true,"count":8},"lib":{"ok":true,"count":4}};
 window.CRAWLED = [
  {
