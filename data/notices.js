@@ -1,7 +1,77 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-07T22:20:11.236Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":11},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":6},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":10},"lib":{"ok":true,"count":3}};
+window.CRAWLED_AT = "2026-12-08T09:36:43.706Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":11},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":6},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":10},"lib":{"ok":true,"count":7}};
 window.CRAWLED = [
+ {
+  "id": "lib-NGRiMmU0MDJmQzYwMTFuYXk0ZUlqTDRGUlZpNjAxMkRBWA==",
+  "source": "official",
+  "board": "lib",
+  "host": "학술정보원",
+  "title": "DBpia 12월 온라인 교육 안내(학업 역량 강화 교육)",
+  "posted": "2026-12-08",
+  "campus": "\"_tscCmtKeyNum_\"",
+  "pinned": false,
+  "link": {
+   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYXk0ZUlqTDRGUlZpNjAxMkRBWA%3D%3D",
+   "method": "GET"
+  },
+  "text": "누리미디어에서 DBPIA 12월 온라인 교육으로 '방학 맞이 학업 역량 강화 교육'을 아래와 같이 진행하오니 많은 관심과 참여 부탁드립니다.\n※ 본 교육은 누리미디어(DBPIA)에서 주최하는 것으로 관련 문의는 포스터 하단 교육 문의 이메일로 연락주시기 바랍니다.\n※ 교육 신청은 포스터의 교육 일정별 QR 코드로 신청페이지에 접속하셔서 직접 신청해주세요.\n첨부파일 :\nDBpia 12월 온라인 교육_02.png [ 1.30123 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'",
+  "sub": "비교과·프로그램"
+ },
+ {
+  "id": "lib-NGRiMmU0MDJmQzYwMTFuYjY0ZU5XZDRGUlZpNjAxMkRBZg==",
+  "source": "official",
+  "board": "lib",
+  "host": "학술정보원",
+  "title": "DBpia 12월 온라인 교육 안내(DBpia & DBpia AI & Cit..",
+  "posted": "2026-12-08",
+  "campus": "\"_tscCmtKeyNum_\"",
+  "pinned": false,
+  "link": {
+   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYjY0ZU5XZDRGUlZpNjAxMkRBZg%3D%3D",
+   "method": "GET"
+  },
+  "text": "누리미디어에서 DBPIA 12월 온라인 교육으로 'DBpia & DBpia AI & Citeasy' 교육을 아래와 같이 진행하오니 많은 관심과 참여 부탁드립니다.\n※ 본 교육은 누리미디어(DBPIA)에서 주최하는 것으로 관련 문의는 포스터 하단 교육 문의 이메일로 연락주시기 바랍니다.\n※ 교육 신청은 포스터의 교육 일정별 QR 코드로 신청페이지에 접속하셔서 직접 신청해주세요.\n첨부파일 :\nDBpia 12월 온라인 교육_01.png [ 1.65945 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'",
+  "sub": "비교과·프로그램"
+ },
+ {
+  "id": "lib-NGRiMmU0MDJmQzYwMTFuYjY0ZU16YjRGUlZpNjAxMkRBZg==",
+  "source": "official",
+  "board": "lib",
+  "host": "학술정보원",
+  "title": "AccessMedicine 시범서비스 안내",
+  "posted": "2026-12-08",
+  "campus": "\"_tscCmtKeyNum_\"",
+  "pinned": false,
+  "link": {
+   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYjY0ZU16YjRGUlZpNjAxMkRBZg%3D%3D",
+   "method": "GET"
+  },
+  "text": "학술정보원에서는 AccessMedicine 시범서비스를 아래와 같이 1개월간 진행하오니 많은 관심과 이용 바랍니다.\n1. AccessMedicine 서비스 내용\n- McGraw Hill 에서 출판되는 의생명과학 200종 이상의 단행본 원문 제공\n(Harrison’s Principles of Internal Medicine 포함 의학 교과서 최신판 제공)\n- 약물 정보, 멀티미디어 자료, 주제별 임상 사례, 환자 교육자료 등의 정보 포함\n2. 시범서비스 기간 : 2026. 12. 1(화) ~ 12. 31(목) (1개월)\n3. 접속 URL : https://accessmedicine.mhmedical.com\n4. 이용가이드 : 첨부파일 확인\n첨부파일 :\nAccessMedicine_User Guide_2026.pdf [ 21.73023 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'\n[KR]ACM_flyer_1.jpg [ 0.17974 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'",
+  "periods": [
+   {
+    "start": "2026-12-01",
+    "end": "2026-12-31"
+   }
+  ],
+  "sub": "일반 공지"
+ },
+ {
+  "id": "lib-NGRiMmU0MDJmQzYwMTFuYjY0ZUtLUjRGUlZpNjAxMkRBZg==",
+  "source": "official",
+  "board": "lib",
+  "host": "학술정보원",
+  "title": "2026학년도 2학기 EU-Reader 어워즈 수상자 안내",
+  "posted": "2026-12-08",
+  "campus": "\"_tscCmtKeyNum_\"",
+  "pinned": false,
+  "link": {
+   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYjY0ZUtLUjRGUlZpNjAxMkRBZg%3D%3D",
+   "method": "GET"
+  },
+  "text": "2026학년도 2학기 EU &ndash; Reader 어워즈 수상자 안내\n✦ 시상 일정은 개별 통지 예정입니다.\n✦ 만족도 조사 미참여 시 시상 대상 제외\n만족도 조사 바로가기\n첨부파일 :\n26-2 어워즈.jpg [ 0.20541 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'",
+  "sub": "일반 공지"
+ },
  {
   "id": "acad-1096",
   "source": "official",
