@@ -1,7 +1,67 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-08T21:01:53.673Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":11},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":6},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":10},"lib":{"ok":true,"count":7}};
+window.CRAWLED_AT = "2026-12-09T09:17:03.491Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":11},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":6},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":6},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":10},"lib":{"ok":true,"count":7}};
 window.CRAWLED = [
+ {
+  "id": "intl-557",
+  "source": "official",
+  "board": "intl",
+  "host": "국제교류팀",
+  "title": "2026년도 제5회 EU모의토익 자가진단 프로그램 신청 안내",
+  "posted": "2026-12-09",
+  "pinned": false,
+  "link": {
+   "url": "https://eulji.ac.kr/international/index.html?menuno=4856",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "557",
+    "siteno": "300",
+    "no": "1238",
+    "page": "1",
+    "ztag": "rO0ABXQAMjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iMTIzOCIgc2tpbj0ibm90aWNlIj48L2NhbGw+"
+   }
+  },
+  "list": "https://eulji.ac.kr/international/index.html?menuno=4856",
+  "text": "안녕하세요, 을지대학교 국제교류팀에서는 아래와 같이 <2026년도 제5회 EU 모의토익 자가진단 프로그램>을 시행하오니 많은 참여바랍니다.\n1. 신청일시: 12.9(수)~12.14(월) 16:00까지\n2. 시험일시: 12.17(목)~12.18(금) 00:00~23:59까지\n3. 시험방식: 비대면 온라인시험\n4. 응 시 료: 10,000원\n5. 참가혜택: 응시자에게 마일리지 장학금 10점(=15,000원) 지급(환불자, 미응시자는 마일리지 미지급)\n6. 기한 내 1회 응시/재응시 불가\n7. 환불신청\n⦁환불신청은 12.14(월) 오후 4시까지 신청 가능하며 이후에는 신청이 불가합니다.\n⦁환불은 시험 종료 후 일괄 처리되므로 입금 전 신중히 고려하기 바랍니다.\n⦁환불 신청자는 ☎031.740.7517로 문의하면 신청양식 발송\n◆ 주의사항: 12.14(월) 오후 4시까지 납부해야 접수가 완료되며,\n반드시 신청자 본인 이름과 학부를 기입해 응시료 입금바랍니다.\n※ 신청만 하고 기한 내 응시료를 납부하지 않을 경우 신청이 취소됩니다.",
+  "deadline": "2026-12-14",
+  "mileage": 10,
+  "periods": [
+   {
+    "start": "2026-12-09",
+    "end": "2026-12-14"
+   },
+   {
+    "start": "2026-12-17",
+    "end": "2026-12-18"
+   }
+  ],
+  "sub": "장학·지원"
+ },
+ {
+  "id": "liberal-214",
+  "source": "official",
+  "board": "liberal",
+  "host": "교양학부",
+  "title": "「제13회 EU 교양교과목 제안대회」결과 및 시상식 안내",
+  "posted": "2026-12-09",
+  "pinned": false,
+  "link": {
+   "url": "https://liberal.eulji.ac.kr/?menuno=3273",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "214",
+    "siteno": "242",
+    "no": "871",
+    "page": "1",
+    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODcxIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
+   }
+  },
+  "list": "https://liberal.eulji.ac.kr/?menuno=3273",
+  "text": "안녕하세요.\n을지대학교 교양학부 입니다.\n을지대학교 대학혁신지원사업단과 교양학부가 주관한 '제13회 EU교양교과목 제안대회'에 보여주신 재학생 여러분의 뜨거운 관심과 성원에 감사드리며, 아래와 같이 결과를 발표합니다.\n2. 시상식 및 시상금 안내 : 추후 학과를 통해 안내 예정(팀 수상자는 대표자1명 상장발급)",
+  "sub": "공모전"
+ },
  {
   "id": "lib-NGRiMmU0MDJmQzYwMTFuYXk0ZUlqTDRGUlZpNjAxMkRBWA==",
   "source": "official",
