@@ -1,7 +1,53 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-09T23:48:24.909Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":11},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":6},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":6},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":10},"lib":{"ok":true,"count":7}};
+window.CRAWLED_AT = "2026-12-10T12:43:33.637Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":11},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":6},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":10},"lib":{"ok":true,"count":8}};
 window.CRAWLED = [
+ {
+  "id": "aac-24",
+  "source": "official",
+  "board": "aac",
+  "host": "전공설계지원센터",
+  "title": "을지대학교, 2026학년도 전공어드바이저교수제 성과공유회 개최",
+  "posted": "2026-12-10",
+  "pinned": true,
+  "link": {
+   "url": "https://eulji.ac.kr/aac/index.html?menuno=7191",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "24",
+    "siteno": "183",
+    "no": "1936",
+    "page": "1",
+    "ztag": "rO0ABXQAMjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iMTkzNiIgc2tpbj0ibm90aWNlIj48L2NhbGw+"
+   }
+  },
+  "list": "https://eulji.ac.kr/aac/index.html?menuno=7191",
+  "text": "을지대학교, 2026학년도 전공어드바이저교수제 성과공유회 개최\n상담 실적 및 만족도 성과 공유…학생 맞춤형 전공 탐색 지원 강화\n을지대학교 전공설계지원센터는 지난 12월 7일 하이브리드 강의실에서 「2026학년도 전공어드바이저교수제 성과공유회」를 개최했다.\n이번 성과공유회는 전공어드바이저 교수와 실무 담당자를 대상으로 전공어드바이저교수제의 운영 방향과 2025~2026학년도 프로그램 운영 성과를 공유하고, 향후 발전 방향을 논의하기 위해 마련됐다.\n(이미지 제공 = 전공설계지원센터)\n전공어드바이저교수제는 전공자율선택제 입학생과 다전공을 희망하는 학생들이 자신의 적성과 관심에 맞는 전공을 탐색하고 설계할 수 있도록 맞춤형 상담을 지원하는 프로그램이다. 특히 학생들이 현재 소속된 전공뿐 아니라 관심 있는 분야의 학부·학과 및 전공에 관한 정보를 구체적으로 탐색할 수 있도록 돕는 데 목적이 있다.\n이를 위해 매년 학부·학과·전공별 전공어드바이저 교수를 지정하고, 학생의 요구에 적합한 교수와 1:1 맞춤형 상담을 연계하고 있다. 또한 필요에 따라 관련 분야 전문가 및 재학생과의 상담도 연계해 학생들이 다양한 관점에서 전공 정보를 얻고 진로 및 전공 선택 방향을 구체화할 수 있도록 지원하고 있다.\n프로그램 운영 실적은 2025학년도 총 21건에서 2026학년도 총 26건으로 증가했다. 특히 2026학년도에는 홈페이지 상담 신청 게시판 개선, 을지-TEM 이수 시간 부여 기준 완화, 자유전공학부 및 교양학부 소속 교수 추가 지정 등을 통해 학생들의 상담 접근성과 운영 지원 체계를 강화했다.\n학생 만족도 역시 높은 수준을 보였다. 2026학년도 만족도 조사 결과 전체 평균 4.92점(5점 만점)을 기록해 전년도 4.65점보다 0.27점 상승했다. 학생들은 상담을 통해 전공 및 진로에 대한 이해도를 높이고 구체적인 진로 방향을 설정할 수 있었으며, 교수의 연구 및 프로젝트 경험과 취업 관련 조언 등 실질적인 정보를 얻을 수 있었다고 평가했다.\n이번 성과공유회에서는 운영 성과와 함께 학생 및 운영 교수자들의 의견을 바탕으로 향후 개선 방향도 논의했다. 주요 개선 과제로는 ▲센터 사전 상담을 통한 학생별 맞춤형 교수 매칭 ▲상담 신청부터 일정 조율 및 사후 관리까지의 운영 체계화 ▲홈페이지 및 다양한 홍보 채널을 활용한 정기적인 프로그램 홍보 ▲상담 신청 및 결과보고 양식 개선 ▲EIS 기반 상담 관리 메뉴 개발 등이 제시됐다.\n전공설계지원센터는 앞으로 학생의 기존 전공과 희망 진로를 연계한 융합형 비교과 프로그램 운영도 검토하는 등 전공 탐색을 넘어 학생 개개인의 진로 설계까지 지원할 수 있도록 프로그램을 발전시켜 나갈 계획이다.\n전공설계지원센터 문은경 센터장은 “전공어드바이저교수제는 전공자율선택제 입학생을 비롯해 전공 변경이나 다전공 이수를 희망하는 학생들이 다양한 학부·학과·전공에 대한 이해를 넓히고, 자신의 적성과 관심에 맞는 전공을 탐색하고 설계할 수 있도록 지원하는 프로그램”이라며 “앞으로도 학생과 교수자의 의견을 적극 반영해 맞춤형 상담 체계",
+  "sub": "비교과·프로그램"
+ },
+ {
+  "id": "lib-NGRiMmU0MDJmQzYwMTFuYXk0ZUpHTjRGUlZpNjAxMkRBWA==",
+  "source": "official",
+  "board": "lib",
+  "host": "학술정보원",
+  "title": "LWW Health Library  Pharmacy Colletion 시범서..",
+  "posted": "2026-12-10",
+  "campus": "\"_tscCmtKeyNum_\"",
+  "pinned": false,
+  "link": {
+   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYXk0ZUpHTjRGUlZpNjAxMkRBWA%3D%3D",
+   "method": "GET"
+  },
+  "text": "학술정보원에서는 LWW Health Library Pharmacy Colletion 시범서비스를 아래와 같이 1개월간 진행하오니 많은 관심과 이용 바랍니다.\n1. LWW Health Library Pharmacy Colletion 서비스 내용\n- LWW에서 출판되는 약학 실무, 수학, 약물요법, 의약화학, 제약과학 등의 25종 이상의 핵심 교재 제공\n- 기술 및 술기와 주요 주제를 다룬 동영상 및 오디오 자료\n- 보충이 필요한 부분을 파악하기 위한 자가 진단 질문\n- 임상 기술 평가 체크 리스트\n- 다양한 환자 사례를 아우르는 수많은 사례 연구\n2. 시범서비스 기간 : 2026. 12. 1(화) ~ 12. 31(목) (1개월)\n3. 접속 URL : https://integratedpharmacy.lwwhealthlibrary.com/index.aspx\n4. 이용가이드 : 첨부파일 확인\n첨부파일 :\nLWW Health Library 이용매뉴얼.pdf [ 2.48738 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'\nLWW HL - Pharmacy_소개자료_1.jpg [ 0.16362 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'",
+  "periods": [
+   {
+    "start": "2026-12-01",
+    "end": "2026-12-31"
+   }
+  ],
+  "sub": "일반 공지"
+ },
  {
   "id": "intl-557",
   "source": "official",
@@ -179,7 +225,7 @@ window.CRAWLED = [
   "host": "전공설계지원센터",
   "title": "전공설계지원센터, 다양한 전공 탐색 기회 제공하는 ‘EU-오픈클래스’ 운영 성료",
   "posted": "2026-12-04",
-  "pinned": true,
+  "pinned": false,
   "link": {
    "url": "https://eulji.ac.kr/aac/index.html?menuno=7191",
    "method": "POST",
