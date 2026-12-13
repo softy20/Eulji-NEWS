@@ -1,6 +1,6 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-12T13:29:01.947Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":11},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":6},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":10},"lib":{"ok":true,"count":8}};
+window.CRAWLED_AT = "2026-12-13T00:46:14.206Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":11},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":6},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":10},"lib":{"ok":true,"count":6}};
 window.CRAWLED = [
  {
   "id": "aac-24",
@@ -1756,44 +1756,6 @@ window.CRAWLED = [
    }
   ],
   "sub": "비교과·프로그램"
- },
- {
-  "id": "lib-NGRiMmU0MDJmQzYwMTFuYk00ZU16YjRGUlZpNjAxMkRBdg==",
-  "source": "official",
-  "board": "lib",
-  "host": "학술정보원",
-  "title": "이러닝 컨텐츠 시범 서비스 운영 안내",
-  "posted": "2026-09-14",
-  "campus": "\"_tscCmtKeyNum_\"",
-  "pinned": false,
-  "link": {
-   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYk00ZU16YjRGUlZpNjAxMkRBdg%3D%3D",
-   "method": "GET"
-  },
-  "text": "학술정보원에서는 교수학습 지원을 위한 IT, AI, 통계분석 이러닝 컨텐츠 시범 서비스를 아래와 같이 운영하오니 많은 이용 바랍니다.\n※ 컨텐츠별 서비스 목록 첨부파일 참고\n첨부파일 :\nITGO_AItgo_STATGO_서비스목록.xlsx [ 0.51498 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'\n이러닝 컨텐츠 시범 서비스 운영 안내.jpg [ 0.83872 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'",
-  "sub": "일반 공지"
- },
- {
-  "id": "lib-NGRiMmU0MDJmQzYwMTFuYk00ZUtLUjRGUlZpNjAxMkRBdg==",
-  "source": "official",
-  "board": "lib",
-  "host": "학술정보원",
-  "title": "[인성과대학생활] 3주차 수강 안내 [작가와의 만남] 및 대체활동",
-  "posted": "2026-09-14",
-  "campus": "\"_tscCmtKeyNum_\"",
-  "pinned": false,
-  "link": {
-   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYk00ZUtLUjRGUlZpNjAxMkRBdg%3D%3D",
-   "method": "GET"
-  },
-  "text": "[성남캠퍼스] 인대생 3주차 도서관 이용자 교육 수강 안내\n안녕하세요. 성남캠퍼스 학술정보원에서 인성과 대학생활 3주차 수강을 안내합니다.\n3주차 시작일은 9월 15일(화)이며, 캠퍼스별 교육 내용이 상이합니다. 반드시 출결 조건을 확인 바랍니다.\n[필수 ] 작가와의 만남 강연회 (오프라인)\n1) 일시 : 2026년 9월 17일(목) 14:00\n2) 장소 : 성남캠퍼스 뉴밀레니엄센터 지하1층 대강당\n3) 주제 : 계절과 일상의 행복에 대한 이야기 강연 (초청 작가 김신지)\n4) 출결 : 강연회 참석 후 만족도조사 실시 (현장참여)\n[대체 ] LMS 대체 활동 (온라인)\n1) 기간 : 09.15.(화) 11:00~ 09.21.(월) 23:00\n2) 장소 : 사이버캠퍼스(LMS) 접속 후 나의 강의실에서 [인대생 3주차] 수업 공지사항 확인\n3) 대상 : 작가와의 만남 강연회에 공식적인 사유로 참석하지 못하는 학생\n4) 사유 : 해당 강연회 시간에 수업, 면담, 교내 행사, 질병 등 공식적으로 증빙할 수 있는 활동\n5) 출결 대체 방법\n①3주차 신청서(https://forms.gle/CQRh7es358nXy8nA6 )에 참석 불가 반드시 표시!!\n②증빙 자료 별도 구글 폼에 파일로 탑재\n③가능한 시간에 LMS 접속하여 대체 교육 실시\n④증빙서류* 파일 탑재 어려울 경우 출력하여 방문 제출, 또는 LMS 과제 란에 함께 탑재\n6) 증빙서류\n①수업 : 시간표 캡쳐\n②면담 : 교수님 확인 (출결 대체 확인서 제출)\n③행사 : 학과(부) 확인 (출결 대체 확인서 제출)\n④질병 : 진료확인서\n[유의사항 ]\n1) 자세한 내용은 사전 배부된 인성과 대학생활 워크북 및 LMS 수업 공지사항을 참고하세요.\n2) 기간 내 활동이 진행되지 않으면 출결 인정이 불가합니다.\n3) 수강현황은 캠퍼스 별 출결 수합 이후(10월 12일 예정) 학과로 일괄 전달 예정입니다.\n4) 출결과 관련한 문의는 [성남캠퍼스]로 해주세요.\n5) 전화: 031-740-7497/ 채널: 을지대학술정보원/ 방문: 범석관 6층 안내데스크 또는 6층 사무실\n첨부파일 :\n2026-2 작가와의 만남 제철행복 포스터.jpg [ 1.20884 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'",
-  "periods": [
-   {
-    "start": "2026-09-15",
-    "end": "2026-09-21"
-   }
-  ],
-  "sub": "일반 공지"
  },
  {
   "id": "innov-1325",
