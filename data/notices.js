@@ -1,6 +1,6 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-13T11:24:59.445Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":11},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":6},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":10},"lib":{"ok":true,"count":6}};
+window.CRAWLED_AT = "2026-12-14T00:20:54.944Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":10},"lib":{"ok":true,"count":6}};
 window.CRAWLED = [
  {
   "id": "aac-24",
@@ -1693,66 +1693,6 @@ window.CRAWLED = [
    {
     "start": "2026-09-16",
     "end": "2026-09-30"
-   }
-  ],
-  "sub": "비교과·프로그램"
- },
- {
-  "id": "job-670",
-  "source": "official",
-  "board": "job",
-  "host": "진로취창업센터",
-  "title": "[공지] [성남시청소년청년재단]청년창업 아이디에이션4.0 합격자 발표",
-  "posted": "2026-09-15",
-  "pinned": false,
-  "link": {
-   "url": "https://job.eulji.ac.kr/index.html?menuno=4371",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "670",
-    "siteno": "285",
-    "no": "1173",
-    "page": "1",
-    "ztag": "rO0ABXQAMjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iMTE3MyIgc2tpbj0ibm90aWNlIj48L2NhbGw+"
-   }
-  },
-  "list": "https://job.eulji.ac.kr/index.html?menuno=4371",
-  "text": "을지대학교 재학생 3명이 성남시청소년청년재단 주관 사업 [청년창업 아이디에이션4.0]에 합격했습니다!\n※ 3명 최종 합격 ※\n의료공학과 4학년 오형준\n빅데이터인공지능학과 2학년 김준한\n빅데이터인공지능학과 2학년 황유찬\n진심으로 축하드리며, 여러분의 열정과 도전정신이 빛나는 값진 성과에 큰 박수를 보냅니다.\n★앞으로 펼쳐질 여정도 응원합니다★\n본교 아이디어 합격자는 총 7명이었으며, 미국 기업 및 탐방 인원으로 3명이 선정되었습니다.\n진로 취·창업센터에서는 전체 재학생 대상으로 해당 공모전을 적극 홍보하고,\n특히 창업아이템 경진대회 참여자와 학생자율동아리 학생들에게 재차 안내하며,\n참가 신청에 필요한 정보 제공과 서류 검토 및 첨삭 등 실질적인 지원을 제공했습니다.\n앞으로도 본교 학생들이 도전하고 성장할 수 있도록 다양한 외부 기관 사업을 지속적으로 발굴·안내하겠습니다.\n관련 정보 제공과 서류 첨삭 지원을 통해 진로 개발과 창업 역량을 키우고, 외부 활동에서도 값진 성과와 경험을\n쌓을 수 있도록 적극 돕겠습니다!",
-  "sub": "공모전"
- },
- {
-  "id": "intl-552",
-  "source": "official",
-  "board": "intl",
-  "host": "국제교류팀",
-  "title": "2026 2학기 ECS 프로그램(Eulji Culture Sharing) 참가자 모집 안내",
-  "posted": "2026-09-15",
-  "pinned": false,
-  "link": {
-   "url": "https://eulji.ac.kr/international/index.html?menuno=4856",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "552",
-    "siteno": "300",
-    "no": "1238",
-    "page": "1",
-    "ztag": "rO0ABXQAMjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iMTIzOCIgc2tpbj0ibm90aWNlIj48L2NhbGw+"
-   }
-  },
-  "list": "https://eulji.ac.kr/international/index.html?menuno=4856",
-  "text": "안녕하세요, 국제교류팀입니다.\n외국인 유학생의 한국유학생활 적응을 지원하기 위하여 2026학년도 2학기 ECS 프로그램을 다음과 같이 시행하오니 관심 있는 학생들은 지원바랍니다.\n1. 프로그램 내용\n◦ 외국인 학생의 초기 정착 지원과 원활한 생활 및 학사 적응을 위해 제공되는 교내 1:1 매칭 문화교류 프로그램\n2. 프로그램 내용\n◦ 프로그램명: ECS 프로그램(Eulji Culture Sharing)\n◦ 활동기간: 2026. 9. 28.(월) ~ 12. 14.(월)\n◦ 활동내용: 재학생 1명과 유학생 1명이 한 팀을 이루어 활동 진행\n- 한국어학습지도\n- 교내생활 안내(EIS 활용방법, 도서관 등의 학교 시설 이용 안내, 교내행사 참여등)\n- 상호언어학습 및 문화교류\n3. 지원자격\n◦ 평점평균 2.5이상인 한국인 재학생 (※ 학과, 성별 무관)\n◦ 활동기간 중 5회 이상 반드시 참여 가능한 자\n※ 활동시간은 매칭한 외국인학생과 협의\n◦ 멘티학생을 잘 이해하고 친절하게 도와줄 수 있는 학생\n4. 신청기간 및 선발기준\n가. (신청기간)\n◦ 신청방법 : EIS(교육정보전산시스템) 비교과-ECS 프로그램 참가신청서 제출\n◦ 신청기간 : 2026. 9. 15.(화) ~ 9. 21.(월)\n◦ 합격발표 : 2026. 9. 22.(화) 카카오워크로 개별 안내\n나. (선발기준)\n◦ 직전학기 성적(성적구간에 따라 가산점 부여)\n◦ 멘티학생 국적에 해당하는 외국어자격증(영어/중국어) 소지자에게 가산점 부여\n※ 동점자가 발생할 경우, 외국어자격 고득점 순으로 우선 선발\n5. 모집인원\n※ 신청서에 희망국가학생의 순위를 작성\n※ 선발기준 및 신청인원에 따라 1순위학생과 매칭되지 않을 경우, 2순위 학생으로 배정될 수 있습니다.\n6. 참가혜택\n◦ 프로그램 지원금 지급: 80,000원/1인\n◦ 마일리지 장학금 50점 지급\n7. 유의사항\n◦ 참가신청서는 반드시 EIS(교육정보전산시스템) 업로드하여야 합니다.\n◦ 특별히 원하는 멘티 매칭이 있을 경우 신청서에 간단히 명시해주시기 바랍니다.\n예) \"미국 교환학생으로 파견되었을 때 친하게 지낸 친구가 교환학생으로 오게 되어 함께 배정되고 싶습니다.\"\n단, 원하는대로 학생 매칭이 이루어지지 않을 수 있습니다.\n◦ 문의처: 국제교류팀(을지관 506호) ☎ 031-740-7517",
-  "deadline": "2026-09-21",
-  "mileage": 50,
-  "periods": [
-   {
-    "start": "2026-09-28",
-    "end": "2026-12-14"
-   },
-   {
-    "start": "2026-09-15",
-    "end": "2026-09-21"
    }
   ],
   "sub": "비교과·프로그램"
