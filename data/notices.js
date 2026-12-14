@@ -1,7 +1,121 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-14T00:20:54.944Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":10},"lib":{"ok":true,"count":6}};
+window.CRAWLED_AT = "2026-12-14T12:09:26.933Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":14},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":12},"lib":{"ok":true,"count":7}};
 window.CRAWLED = [
+ {
+  "id": "counsel-200",
+  "source": "official",
+  "board": "counsel",
+  "host": "인권센터",
+  "title": "[인권센터] 2026년 동계방학 Brand U 진로심리 집단상담 안내",
+  "posted": "2026-12-14",
+  "pinned": true,
+  "link": {
+   "url": "https://counsel.eulji.ac.kr/?menuno=4056",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "200",
+    "siteno": "286",
+    "no": "860",
+    "page": "1",
+    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODYwIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
+   }
+  },
+  "list": "https://counsel.eulji.ac.kr/?menuno=4056",
+  "text": "안녕하세요!\n을지대 인권센터에서 겨울방학을 맞아 \"자기이해와 심리적 성장을 통한 주도적 진로설계\"라는 주제로 진로심리 집단상담을 운영하며,\n집단상담에 참여할 학생들을 모집합니다!\n많은 관심과 참여 부탁드립니다.\n✅ 일정 : 2026. 12. 30(수) ~ 2027. 1. 20(수) (총 4회기) 14:00~16:00\n1회기 : 2026. 12. 30(수) 14:00~16:00\n2회기 : 2027. 1. 6(수) 14:00~16:00\n3회기 : 2027. 1. 13(수) 14:00~16:00\n4회기 : 2027. 1. 20(수) 14:00~16:00\n✅ 운영방식 : 실시간 비대면(Zoom 활용)\n✅ 신청대상 : 성남, 의정부 캠퍼스 재학생 (선착순 15명!!)\n✅ 신청방법 : 구글폼 신청(포스터 내 QR코드 확인)\n✅ 신청기간 : 2026. 12. 23(수)까지\n✅ 참여혜택 : 마일리지 60점 + 비교과 인재인증(H영역)\n※ 모든 회기(4회기)에 참여하셔야 마일리지 60점 지급 및 비교과 인재인증이 됩니다. 불성실한 참여시 마일리지 지급 및 비교과 인재인증이 어려울 수 있습니다.\n자기 이해라는 지도와 진로 불안을 다루는 나침반으로 나만의 길을 찾아가는 진로 여정!\n이번 방학, 인권센터 Brand U 진로심리 집단상담을 통해 진로에 대한 고민과 막막함에서 벗어나 보세요!!",
+  "deadline": "2026-12-23",
+  "date": "2026-12-30",
+  "dateEnd": "2027-01-20",
+  "mileage": 60,
+  "periods": [
+   {
+    "start": "2026-12-30",
+    "end": "2027-01-20"
+   }
+  ],
+  "sub": "일반 공지"
+ },
+ {
+  "id": "acad-1098",
+  "source": "official",
+  "board": "acad",
+  "host": "학사 공지",
+  "title": "2027학년도 1학기 소속변경(전과/전부) 시행 안내",
+  "posted": "2026-12-14",
+  "pinned": false,
+  "link": {
+   "url": "https://eulji.ac.kr/renewal/index.html?menuno=3160",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "1098",
+    "siteno": "194",
+    "no": "568",
+    "page": "1",
+    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTY4IiBza2luPSJub3RpY2UiPjwvY2FsbD4="
+   }
+  },
+  "list": "https://eulji.ac.kr/renewal/index.html?menuno=3160",
+  "text": "",
+  "sub": "학사"
+ },
+ {
+  "id": "acad-1097",
+  "source": "official",
+  "board": "acad",
+  "host": "학사 공지",
+  "title": "2027학년도 1학기 재입학 시행 안내",
+  "posted": "2026-12-14",
+  "pinned": false,
+  "link": {
+   "url": "https://eulji.ac.kr/renewal/index.html?menuno=3160",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "1097",
+    "siteno": "194",
+    "no": "568",
+    "page": "1",
+    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTY4IiBza2luPSJub3RpY2UiPjwvY2FsbD4="
+   }
+  },
+  "list": "https://eulji.ac.kr/renewal/index.html?menuno=3160",
+  "text": "",
+  "sub": "학사"
+ },
+ {
+  "id": "lib-NGRiMmU0MDJmQzYwMTFuYXk0ZUlDSjRGUlZpNjAxMkRBWA==",
+  "source": "official",
+  "board": "lib",
+  "host": "학술정보원",
+  "title": "2026학년도 동계 방학기간 학술정보원 운영 안내",
+  "posted": "2026-12-14",
+  "campus": "\"_tscCmtKeyNum_\"",
+  "pinned": false,
+  "link": {
+   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYXk0ZUlDSjRGUlZpNjAxMkRBWA%3D%3D",
+   "method": "GET"
+  },
+  "text": "첨부파일 :\n동계방학 운영시간.jpg [ 0.09597 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'",
+  "sub": "일반 공지"
+ },
+ {
+  "id": "lib-NGRiMmU0MDJmQzYwMTFuYXk0ZUhmSDRGUlZpNjAxMkRBWA==",
+  "source": "official",
+  "board": "lib",
+  "host": "학술정보원",
+  "title": "2026년 우수학술도서 이용 안내",
+  "posted": "2026-12-14",
+  "campus": "\"_tscCmtKeyNum_\"",
+  "pinned": false,
+  "link": {
+   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYXk0ZUhmSDRGUlZpNjAxMkRBWA%3D%3D",
+   "method": "GET"
+  },
+  "text": "대한민국학술원에서는 기초학문 분야의 우수학술도서를\n기초학문 발전과 출판 및 저술활동 활성화를 도모하기 위해 매년 선정 및 보급하고 있습니다.\n2026년도 우수학술도서가 입수되었으니 하단의 목록 첨부파일을 확인시기 바랍니다.\n학술정보원 홈페이지에서 도서명 검색 후 자료 위치를 확인하실 수 있습니다.\n※ 도서 위치\n(성남) 범석관 6층 자료열람실 우수학술도서(22번 서가)\n(의정부) 일현관 1층 멀티미디어실 우수학술도서 서가\n(대전) 일현의학관 지하 1층 자료열람실 북큐레이션 서가(우수학술도서)\n첨부파일 :\n2026년 우수학술도서 포스터(사업홍보).jpg [ 11.19615 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'\n2026년 우수학술도서 포스터(선정목록).jpg [ 10.61324 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'\n(3캠) 2026년_대한민국학술원_우수학술도서 신청목록.xlsx [ 0.04320 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'",
+  "sub": "일반 공지"
+ },
  {
   "id": "aac-24",
   "source": "official",
@@ -789,22 +903,6 @@ window.CRAWLED = [
   "list": "https://eulji.ac.kr/aac/index.html?menuno=7191",
   "text": "전공설계지원센터, 2026학년도 2학기 ‘EU-오픈클래스’ 프로그램 운영 워크숍 개최\n을지대학교 전공설계지원센터는 2026년 7월 22일(수), 박애관 505호 하이브리드 강의실에서 EU-오픈클래스 프로그램 운영 교수진을 대상으로 ‘2026학년도 2학기 EU-오픈클래스 프로그램 워크숍’을 개최했다.\n이번 워크숍에서는 EU-오픈클래스 프로그램의 운영 방향과 2026학년도 1학기 운영 결과를 공유하고, 2학기 프로그램의 세부 운영 계획 및 향후 추진 일정을 안내했다.\nEU-오픈클래스는 2025학년도 1학기부터 시행된 프로그램으로, 전공자율선택제 입학생을 비롯한 재학생들이 다양한 전공의 대표 교과목을 온라인으로 경험하며 자신의 적성과 관심에 맞는 전공을 탐색하고, 전공 선택에 필요한 정보를 얻을 수 있도록 지원하는 프로그램이다.\n2026학년도 1학기에는 총 13개 전공 및 소단위 전공의 교과목을 운영했으며, EU-오픈클래스Ⅰ(전공자율선택제 신입생 대상)의 이수율은 90.4%, EU-오픈클래스Ⅱ(재학생 대상)는 88.5%를 기록했다. 프로그램 만족도 역시 각각 4.25점과 4.53점(5점 만점)으로 나타나 학생들의 높은 관심과 참여를 확인할 수 있었다.\n특히 학생들의 만족도 조사와 개선 의견을 바탕으로 강의 영상 품질 및 수강 환경 개선, 교과목 확대, 프로그램 운영 방식 다양화 등 운영의 내실화를 위해 프로그램을 개선시키고 있다.\n2026학년도 2학기에는 학부 전공별 대표 교과목을 중심으로 총 25개 교과목을 운영한다. 기존 제작 강의 콘텐츠와 신규 강의 콘텐츠를 함께 활용하고, 사전 영상 제작과 수업 현장 촬영을 병행해 학생들에게 폭넓고 다채로운 학습 경험을 제공할 예정이다. 또한 LMS를 통한 온라인 강의 수강과 학사지도교수 멘토링을 연계하여 학생들이 다양한 전공을 탐색하고 자신의 적성과 관심에 맞는 전공을 체계적으로 설계할 수 있도록 지원할 계획이다.\n을지대학교 전공설계지원센터는 앞으로도 학생들이 다양한 전공을 경험하고 자신에게 적합한 진로와 전공을 주도적으로 설계할 수 있도록 EU-오픈클래스 프로그램을 지속적으로 운영해 나갈 계획이다.",
   "sub": "비교과·프로그램"
- },
- {
-  "id": "lib-NGRiMmU0MDJmQzYwMTFuYjY0ZUpuUDRGUlZpNjAxMkRBZg==",
-  "source": "official",
-  "board": "lib",
-  "host": "학술정보원",
-  "title": "[성남캠퍼스] 기말고사 기간 학술정보원 연장개관 안내(수정)",
-  "posted": "2026-11-23",
-  "campus": "\"_tscCmtKeyNum_\"",
-  "pinned": false,
-  "link": {
-   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYjY0ZUpuUDRGUlZpNjAxMkRBZg%3D%3D",
-   "method": "GET"
-  },
-  "text": "첨부파일 :\n기말고사 연장개관(수정).jpg [ 0.10484 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'",
-  "sub": "일반 공지"
  },
  {
   "id": "acad-1090",
