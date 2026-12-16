@@ -1,7 +1,37 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-15T18:02:58.503Z";
+window.CRAWLED_AT = "2026-12-16T04:00:33.195Z";
 window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":14},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":12},"lib":{"ok":true,"count":7}};
 window.CRAWLED = [
+ {
+  "id": "counsel-201",
+  "source": "official",
+  "board": "counsel",
+  "host": "인권센터",
+  "title": "[인권센터] EU 마음 서포터즈 프로그램 운영 결과",
+  "posted": "2026-12-16",
+  "pinned": false,
+  "link": {
+   "url": "https://counsel.eulji.ac.kr/?menuno=4056",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "201",
+    "siteno": "286",
+    "no": "860",
+    "page": "1",
+    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODYwIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
+   }
+  },
+  "list": "https://counsel.eulji.ac.kr/?menuno=4056",
+  "text": "을지대학교 인권센터에서 EU 마음 서포터즈 활동을 진행했습니다.\n본 활동을 통해 또래상담 역량을 갖춘 마음 서포터즈 양성 및 재학생 내 심리상담 지원체계를 구축했습니다.\n캠퍼스\n운영기간\n운영내용\n참여인원\n만족도\n성남캠퍼스\n2026. 3. 18.(수) ~ 11. 19.(목)\n또래상담자 양성교육 및 역량강화교육 실시\n또래상담활동 및 팀 수퍼비전 실시\n상담자 15명\n내담자 15명\n4.96/5점\n<솔리언 또래상담자 양성교육>\n<의사소통역량강화교육>\n<또래상담 활동>",
+  "periods": [
+   {
+    "start": "2026-03-18",
+    "end": "2026-11-19"
+   }
+  ],
+  "sub": "공모전"
+ },
  {
   "id": "counsel-200",
   "source": "official",
@@ -1184,34 +1214,6 @@ window.CRAWLED = [
   "text": "안녕하세요. 인권센터 양성평등상담실입니다.\nG.V.P.(Gender Value up Program)는 성 및 인권에 대한 주제를 가지고 일상에서 안전한 캠퍼스 문화를 형성을 위한 배움을 갖는 프로그램입니다.\n을지대학교 성남캠퍼스 재학생을 대상으로, 인권에 대해 이해하고 실천을 고민하면서,\n인권 지향적인 캠퍼스를 만들기 위한 방안을 논의하고 배우는 시간을 준비했습니다.\n✅일정 : 11.20.(금) 오후 1시~3시\n✅장소: 창의관 304호 인권센터 세미나실\n✅대상: 성남캠퍼스 재학생 선착순 20명\n✅주제: '인권에 대한 이해와 실천' 집단상담\n✅참가혜택: 마일리지 20점 + 비교과 인재인증 영역(H) + 간식제공\n✅문의: 031-740-7541 / 인권센터 카카오톡 채널\n✅링크: https://forms.gle/vFYX9RmCGPGaBCtK7​",
   "date": "2026-11-20",
   "place": "창의관 304호 인권센터 세미나실",
-  "mileage": 20,
-  "sub": "비교과·프로그램"
- },
- {
-  "id": "counsel-189",
-  "source": "official",
-  "board": "counsel",
-  "host": "인권센터",
-  "title": "[의정부캠퍼스] 2026년G.V.P. 양성평등 집단상담 (의료현장에서의 인권)",
-  "posted": "2026-11-05",
-  "pinned": false,
-  "link": {
-   "url": "https://counsel.eulji.ac.kr/?menuno=4056",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "189",
-    "siteno": "286",
-    "no": "860",
-    "page": "1",
-    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODYwIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
-   }
-  },
-  "list": "https://counsel.eulji.ac.kr/?menuno=4056",
-  "text": "인권센터 의정부캠퍼스입니다!\n인권센터에서 \"의료현장에서의 인권\"을 주제로 한 집단 프로그램인 G.V.P.를 진행합니다.\n의료 현장서 마주할 수 있는 여러 가지 인권 문제에 대해서 미리 생각해보고,\n적절하게 대응할 수 있는 방법을 함께 알아봅니다!\n✅일시 : 2026년 11월 19일(목) 13:00~15:00\n✅장소 : 일현관 734호 인권센터 세미나실\n✅대상 : 건강한 의료보건인을 꿈꾸는 의정부캠퍼스 재학생\n✅신청방법 : 구글폼 작성(https://forms.gle/9Sbvti2w8ejhnv1V8) (~11/12)\n✅혜택 : 마일리지 20점 + 비교과 인재인증(H영역)\n\"나를 잘 지켜야, 환자도 잘 지킬 수 있으니까\"\n\"미래의 보건의료 인재인 을지대 학우들을 위한 특별한 시간!\"\n❓문의: 031-951-3632",
-  "deadline": "2026-11-12",
-  "date": "2026-11-19",
-  "place": "일현관 734호 인권센터 세미나실",
   "mileage": 20,
   "sub": "비교과·프로그램"
  },
