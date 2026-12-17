@@ -1,7 +1,46 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-17T04:27:40.632Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":14},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":12},"lib":{"ok":true,"count":7}};
+window.CRAWLED_AT = "2026-12-17T15:30:56.177Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":14},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":12},"lib":{"ok":true,"count":9}};
 window.CRAWLED = [
+ {
+  "id": "lib-NGRiMmU0MDJmQzYwMTFuYXk0ZUxPVjRGUlZpNjAxMkRBWA==",
+  "source": "official",
+  "board": "lib",
+  "host": "학술정보원",
+  "title": "AI 연구 지원서비스 관련 시범 교육 안내",
+  "posted": "2026-12-17",
+  "campus": "\"_tscCmtKeyNum_\"",
+  "pinned": false,
+  "link": {
+   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYXk0ZUxPVjRGUlZpNjAxMkRBWA%3D%3D",
+   "method": "GET"
+  },
+  "text": "학술정보원에서는 AI 연구 지원서비스 도입을 위해 시범교육을 아래와 같이 온라인으로 진행합니다.\n현재 도입을 검토하고 있는 DBpia AI, Scinapse AI를 대상으로 이용 교육을 진행하오니 관심 있는 분들의 많은 참여 부탁드립니다.\n또한 DBpia AI, Scinapse AI 서비스를 직접 경험해보실 수 있게 시범서비스도 진행하고 있으니 많은 이용 바랍니다.\n- DBpia AI : https://ai.dbpia.co.kr/ko/search\n- Scinapse AI : https://ai.scinapse.io(~2027.2.28)\n- DBpia AI 이용 교육 신청(12/22 16시) : https://us06web.zoom.us/webinar/register/WN_5qTfXOOaQlWz8uzntzAMKw\n- Scinapse AI 이용 교육 신청(12/22 17시) : https://us06web.zoom.us/meeting/register/9-FJD2hjQ9KsJRIGunZitw\n첨부파일 :\nAI 연구 지원 서비스 시범 교육 안내.jpg [ 0.47528 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'\nDBpia AI_이용 교육 자료_261222.pdf [ 5.76121 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'\nScinapse_Scinapse AI_이용 교육 자료_261222.pdf [ 1.87574 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'",
+  "deadline": "2026-12-22",
+  "sub": "비교과·프로그램"
+ },
+ {
+  "id": "lib-NGRiMmU0MDJmQzYwMTFuYXk0ZUtyVDRGUlZpNjAxMkRBWA==",
+  "source": "official",
+  "board": "lib",
+  "host": "학술정보원",
+  "title": "Scinapse Insight, Scinapse AI 시범서비스 안내",
+  "posted": "2026-12-17",
+  "campus": "\"_tscCmtKeyNum_\"",
+  "pinned": false,
+  "link": {
+   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYXk0ZUtyVDRGUlZpNjAxMkRBWA%3D%3D",
+   "method": "GET"
+  },
+  "text": "학술정보원에서는 AI 연구 지원 서비스 도입을 검토하기 위해 Scinapse Insight, Scinapse AI 시범서비스를 아래와 같이 진행하오니 많은 관심과 이용 바랍니다.\n1. 시범서비스 기간 : 2026. 12. 17(목) ~ 2027. 2. 28(일)\n2. Scinapse Insight 소개\n- 전 세계 2억 5천만 건 이상의 OA논문을 대상으로 인용 네트워크와 연구 동향 데이터를 분석하여 분야 별 주요 연구자, 핵심 연구, 새로운 연구 방향 제공\n- AI 기반 논문 추천, 요약, 인용 연계 및 트렌드 분석, 아티클 영향력 지수 제공\n- 관련 문헌의 인용 패턴 분석, 인용관계를 시각적으로 제공하여 연구의 흐름 파악에 용이\n- 최신 연구 동향을 효과적으로 따라갈 수 있도록 학술 문헌을 집계·분석해 인사이트를 제공\n3. Scinapse AI 소개\n- Scinapse AI는 단순 요약·리뷰, 질의응답 도구가 아닌, 연구 전 과정을 동반하는 채팅형 연구 보조 AI Tool (Co-scientist)\n- 논문 수를 많이 나열하는 것이 아닌, 해당 분야에서 핵심적으로 중요한 연구를 이해하는 데 초점\n- 7단계 연구 워크플로우 제공으로 연구 아이디어를 체계적으로 발전시기기 위한 흐름으로 용이\n- [1단계] 초기탐색 - [2단계] 문헌 리뷰 - [3단계] 챌린지 도출 - [4단계] 아이디어 생성 - [5단계] 참신성 평가 - [6단계] 비판적 검토 - [7단계] 아이디어 개선의 플로우로 연구를 지원\n- 키워드 유사도 기반 검색이 아닌, 논문 간 인용 관계·연구 영향도·분야별 맥락 분석을 기반으로 정보를 제공함\n4. 접속 URL : [Scinapse Insight] - https://www.scinapse.io\n[Scinapse AI] - https://ai.scinapse.io\n5. 접속 방법(Scinapse AI)\n- 회원가입 및 로그인 후 이용 (eulji.ac.kr 계정으로 가입)\n- 최초 계정 생성시 반드시 교내 PC에서 계정 생성 필요\n(교내 IP 대역 내에서 회원가입을 해야 기관 인증 가능, 인증기간 90일 경과 시 교내 IP 대역에서의 접속을 통해 재인증 필요)\n6. 이용 가이드 : 첨부파일 확인\n첨부파일 :\nScinapse Insight_매뉴얼.pdf [ 5.41944 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'\nScinapse AI_매뉴얼.pdf [ 0.66105 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'",
+  "periods": [
+   {
+    "start": "2026-12-17",
+    "end": "2027-02-28"
+   }
+  ],
+  "sub": "일반 공지"
+ },
  {
   "id": "counsel-201",
   "source": "official",
