@@ -1,7 +1,38 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-17T15:30:56.177Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":14},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":12},"lib":{"ok":true,"count":9}};
+window.CRAWLED_AT = "2026-12-18T03:44:51.376Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":13},"lib":{"ok":true,"count":9}};
 window.CRAWLED = [
+ {
+  "id": "acad-1099",
+  "source": "official",
+  "board": "acad",
+  "host": "학사 공지",
+  "title": "2027학년도 1학기 휴학 및 복학 신청 안내",
+  "posted": "2026-12-18",
+  "pinned": true,
+  "link": {
+   "url": "https://eulji.ac.kr/renewal/index.html?menuno=3160",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "1099",
+    "siteno": "194",
+    "no": "568",
+    "page": "1",
+    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTY4IiBza2luPSJub3RpY2UiPjwvY2FsbD4="
+   }
+  },
+  "list": "https://eulji.ac.kr/renewal/index.html?menuno=3160",
+  "text": "2027학년도 1학기 휴학 및 복학 신청 안내\n2027학년도 1학기 휴학 및 복학을 희망하는 학생은 다음과 같이 신청하시기 바랍니다.\n1) 신청방법: 교육정보전산시스템(https://eis.eu.ac.kr/) 온라인 신청\n2) 신청기간: 2027. 1. 18.(월) ~ 2027. 2. 26.(금)\n※ 등록금 납부 후 휴학 시 2027. 4. 23.(금)까지 신청 가능\n▰ 신청방법\n교육정보전산시스템(https://eis.eu.ac.kr/) 로그인 &rarr; 학부학사 &rarr; 학적 &rarr; 휴학신청 / 복학신청\n▰ 휴학신청 과정\n* 지도교수 면담과정 누락 시 반려처리 될 수 있으니, 반드시 휴학 신청 전 최소 2회 면담을 진행하여 주시기 바랍니다.\n▰ 휴학구분\n가. 일반휴학\n- 휴학은 1회 1학기 또는 1학년도 단위 신청 가능(재학 중 3년을 초과할 수 없음)\n- 신·편입생, 재입학생은 첫 학기 휴학 불가\n- 개강 후 4주 경과 시 일반휴학 신청 불가(군휴학, 질병휴학 제외)\n단, 등록금 납부 후 휴학할 시 2027. 4. 23.(금)까지 신청 가능\n※ 등록 후 휴학은 등록금 납입 후 자동 전산 변경\n나. 군휴학\n- 입대일 이전 교육정보전산시스템에서 휴학신청(입영통지서 업로드 필수)\n- 등록금 납부 후 군휴학 시 등록금 이월처리\n- 일반휴학 중 입대 시 군휴학 재신청하여야 함(미처리 시 일반 휴학기간 종료 후 제적처리)\n- 수업일수 3/4선 이후 입대예정자가 금학기 일반휴학일 경우 일반휴학은 사용한 것으로 처리\n다. 그 외 휴학\n- 질병휴학: 1학기 또는 1학년도 단위 신청 가능(일반휴학 포함)\n(3주 이상 종합병원급 진단서 첨부, 본인 질병에 한함)\n- 특별휴학: 편입학자 혹은 9학기 이상 등록해야 할 학생의 필수과목이 당해 학기에는 개설되지 않고 다음 학기에 개설되어 1학기 단위로 신청하는 경우\n- 창업휴학: 창업으로 인해 휴학을 신청하는 경우(일반휴학 미포함)\n(해당연도 사업자등록증, 창업계획서 및 사업계획서 첨부)\n* 창업휴학 관련 문의: 교무혁신처\n* 창업계획서 및 사업계획서 양식 문의: 진로취창업지원센터\n- 임신·출산·육아휴학: 최대 2년까지 신청 가능(일반휴학 미포함)\n(임신: 임신진단서 / 출산·육아: 자녀출생증명서)\n▰ 복학신청 과정\n* 복학 신청 전 지도교수님과 면담을 진행하여 주시기 바랍니다.\n▰ 복학구분\n가. 일반복학\n나. 군제대복학(전역증 또는 병적증명서 첨부)\n다. 조기복학\n(조기복학일 경우, 반드시 지도교수 및 학과(전공)장의 허가를 받아야 합니다.)\n※ 복학생은 학사일정 소정의 기간 내에 등록금 납부 및 수강신청을 하여야 합니다.\n▰ 휴학 및 복학 신청 시 유의사항\n가. 신청 전 교육정보전산시스템 기본정보(연락처, 주소 등)를 기입하시기 바랍니다.\n나. 매학기 소정 기간 내에 휴·복학 신청이 가능합니다.\n다. 장학혜택을 받고 휴학 희망 시, 등록기간에 등록금 납부 후 휴학 신청하여 주시기 바랍니다.\n(미등록 시 장학혜택 미적용)\n라. 지도교수 면담만으로 휴·복학 승인이 완료되는 것이 아니므로 반드시 교육",
+  "deadline": "2027-02-26",
+  "periods": [
+   {
+    "start": "2027-01-18",
+    "end": "2027-02-26"
+   }
+  ],
+  "sub": "학사"
+ },
  {
   "id": "lib-NGRiMmU0MDJmQzYwMTFuYXk0ZUxPVjRGUlZpNjAxMkRBWA==",
   "source": "official",
@@ -1179,9 +1210,9 @@ window.CRAWLED = [
   "source": "official",
   "board": "counsel",
   "host": "인권센터",
-  "title": "[인권센터] 폭력예방교육 Quiz 참여 2차 이벤트 안내",
+  "title": "[인권센터] 폭력예방교육 Quiz 참여 2차 이벤트 안내 [종료]",
   "posted": "2026-11-10",
-  "pinned": true,
+  "pinned": false,
   "link": {
    "url": "https://counsel.eulji.ac.kr/?menuno=4056",
    "method": "POST",
@@ -1228,33 +1259,6 @@ window.CRAWLED = [
    }
   ],
   "sub": "공모전"
- },
- {
-  "id": "counsel-190",
-  "source": "official",
-  "board": "counsel",
-  "host": "인권센터",
-  "title": "[성남캠퍼스] 2026-2 G.V.P. 집단상담(인권의 이해와 실천) 안내",
-  "posted": "2026-11-05",
-  "pinned": false,
-  "link": {
-   "url": "https://counsel.eulji.ac.kr/?menuno=4056",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "190",
-    "siteno": "286",
-    "no": "860",
-    "page": "1",
-    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODYwIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
-   }
-  },
-  "list": "https://counsel.eulji.ac.kr/?menuno=4056",
-  "text": "안녕하세요. 인권센터 양성평등상담실입니다.\nG.V.P.(Gender Value up Program)는 성 및 인권에 대한 주제를 가지고 일상에서 안전한 캠퍼스 문화를 형성을 위한 배움을 갖는 프로그램입니다.\n을지대학교 성남캠퍼스 재학생을 대상으로, 인권에 대해 이해하고 실천을 고민하면서,\n인권 지향적인 캠퍼스를 만들기 위한 방안을 논의하고 배우는 시간을 준비했습니다.\n✅일정 : 11.20.(금) 오후 1시~3시\n✅장소: 창의관 304호 인권센터 세미나실\n✅대상: 성남캠퍼스 재학생 선착순 20명\n✅주제: '인권에 대한 이해와 실천' 집단상담\n✅참가혜택: 마일리지 20점 + 비교과 인재인증 영역(H) + 간식제공\n✅문의: 031-740-7541 / 인권센터 카카오톡 채널\n✅링크: https://forms.gle/vFYX9RmCGPGaBCtK7​",
-  "date": "2026-11-20",
-  "place": "창의관 304호 인권센터 세미나실",
-  "mileage": 20,
-  "sub": "비교과·프로그램"
  },
  {
   "id": "innov-1333",
