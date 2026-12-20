@@ -1,6 +1,6 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-19T14:49:58.459Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":3},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":13},"lib":{"ok":true,"count":9}};
+window.CRAWLED_AT = "2026-12-20T03:26:09.463Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":1},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":13},"lib":{"ok":true,"count":9}};
 window.CRAWLED = [
  {
   "id": "acad-1099",
@@ -1760,54 +1760,6 @@ window.CRAWLED = [
   "text": "안녕하세요.\n을지대학교 교양학부입니다.\n2026학년도 EU 호모 후마누스 프로그램 결과를 아래와 같이 발표합니다.\n시상내역\n학과\n학번\n이름\n시상금(원)\n최우수상(1건)\n임상병리학과(의정부)\n2025105031\n전○민\n200,000\n우수상(10건)\n응급구조학과\n2025147007\n김○리\n100,000\n장례산업전공\n2025139006\n권○현\n100,000\n간호학과(의정부)\n2023103084\n최○우\n100,000\n간호학과(성남)\n2025146037\n원○아\n100,000\n사회복지전공\n2025139070\n송○림\n100,000\n간호학과(성남)\n2025146062\n정○정\n100,000\n안경광학과\n2023145504\n신○수\n100,000\n사회복지전공\n2025139098\n임○연\n100,000\n응급구조학과\n2025147037\n채○우\n100,000\n레저산업전공\n2022154007\n김○진\n100,000\n※ 시상금은 2026년 10월 중으로 개별적으로 제출한 통장으로 입금될 예정 (125,000원 이상의 금액은 8.8% 원천징수 후 입금)\n※ 상장은 교양학부 사무실(을지관 201호)에서 방문 수령 가능합니다.",
   "deadline": "2026-08-08",
   "sub": "비교과·프로그램"
- },
- {
-  "id": "ctl-151",
-  "source": "official",
-  "board": "ctl",
-  "host": "교수학습지원센터",
-  "title": "2026-2 Learning Mate 선정 결과 안내",
-  "posted": "2026-09-21",
-  "pinned": true,
-  "link": {
-   "url": "https://ctl.eulji.ac.kr/?menuno=4104",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "151",
-    "siteno": "284",
-    "no": "895",
-    "page": "1",
-    "ztag": "rO0ABXQALzxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODk1IiBza2luPSJmcmVlIj48L2NhbGw+"
-   }
-  },
-  "list": "https://ctl.eulji.ac.kr/?menuno=4104",
-  "text": "안녕하세요. 교수학습지원센터입니다.\n2026학년도 2학기 Learning Mate 선정팀을 다음과 같이 안내드립니다.\n- 다 음 -\n1. 신청 현황: 71팀(372명) 신청\n2. 선정 결과: 30팀(162명) 선정\n3. 선정 명단\n1\n노딕트(No-Dict)\n16\n학점올리조\n2\n끼리끼리\n17\n풀리퀘스트\n3\n점프업(JUMP-UP)\n18\n널스터디\n4\n물소🐃(물치소문난놈들)\n19\n회전근개\n5\nBITE(바이트)\n20\n코스모스(COSMOS)\n6\nPhy'S (Physio Study)\n21\nRE:HOME\n7\n페이스메이커(PaceMaker)\n22\n사랑니빼조\n8\n최강임상\n23\nNurse-Up\n9\nA+TP\n24\nVEIN : POINT\n10\n국시합격Radi\n25\nEXIT\n11\n오지라퍼\n26\n나이팅게인(Nightingain)\n12\nEuLearnIT(을러닛)\n27\nRadi-Up : 라디업\n13\n스펀지 (스포츠·FUN·知)\n28\n빅인어게인\n14\n입파서블(IPPA)\n29\n국수나 먹자\n15\nCLAVIS\n30\n널싱스텝\n※ 동아리 선정은 신청서와 활동계획서를 심사하여 기준에 가장 적합한 팀으로 선정되었으며,\n많은 신청으로 인해 모든 동아리를 선정해드리지 못하는 점 양해 부탁드립니다.\n-\nLearning Mate에 선정된 동아리원들은 첨부된 활동가이드를 참고하시어 동아리 오리엔테이션 참석 및 카페 가입 후 가입인사 바랍니다.\n※ 아래 붉은 글씨로 된 내용을 확인하고 ★반드시★ 숙지하여 주시기 바랍니다.\n1. 팀 당 1명 이상 오리엔테이션 필참 (9월 22일(화)14:00, 15:00 2회 중 1회)\n- 오리엔테이션 참석 일정 설문: https://forms.gle/rbmkV9WG95cPM2YH6\n- 수업 등 공식적인 일정으로 참석 불가 시 구글폼 내 증빙서류 제출 후 LMS 내 오리엔테이션 영상 필수 수강\n- 성남캠퍼스: 박애관 505호 하이브리드 강의실\n- 의정부/대전캠퍼스: LMS 내 오리엔테이션 영상 필수 수강\n2. 네이버 카페 가입 후 가입인사 필수(기간 내 업로드 불가 시, 사유 불문 선정 취소)\n- 네이버 카페 주소 : cafe.naver.com/euctl\n- 가입 승인에 2~3일이 소요될 수 있으므로 미리 가입해 주시기 바랍니다.\n- 기존 동아리 가입자는 ★반드시★ 닉네임을 이번학기 활동 동아리명으로 변경 후 가입인사 바랍니다.\n- 가입인사 입력 기간 : ~10월 2일(금) 23:59까지\n★3. 교육정보전산시스템(EIS)에서 비교과 프로그램 신청 여부 확인\n- 신청서 학번 오류 및 오기입 여부 확인되었는지 개별 확인 필수!\n★4. 개별 및 팀별 활동 중단 시 다음 학기 지원이 불가능합니다★\n※ 문의 031-740-7278 (근무시간 평일 9시~18시, 점심시간 12시~13시 제외)",
-  "sub": "일반 공지"
- },
- {
-  "id": "ctl-150",
-  "source": "official",
-  "board": "ctl",
-  "host": "교수학습지원센터",
-  "title": "2026-2 전공탐색동아리 선정 결과 안내",
-  "posted": "2026-09-21",
-  "pinned": true,
-  "link": {
-   "url": "https://ctl.eulji.ac.kr/?menuno=4104",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "150",
-    "siteno": "284",
-    "no": "895",
-    "page": "1",
-    "ztag": "rO0ABXQALzxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODk1IiBza2luPSJmcmVlIj48L2NhbGw+"
-   }
-  },
-  "list": "https://ctl.eulji.ac.kr/?menuno=4104",
-  "text": "안녕하세요. 교수학습지원센터입니다.\n2026-2학기 전공탐색동아리 선정팀을 다음과 같이 안내 드립니다.\n- 다 음 -\n[선정 명단]\n1. 아웃링크(out-link)\n2. 심리온(心理ON)\n3. SHOT\n4. 내일의 미래\n5. 새싹연구소\n6. Import Pass(임포트 패스)\n7. 잡월드\n8. 위생사관학교\n9. Cosight\n10. 캡스톤 메이커스\n11. 코스티스\n12. Food Lab\n※ 지원 동아리 선정은 신청서와 활동계획서를 심사하여 기준에 가장 적합한 팀으로 선정되었습니다.\n전공탐색동아리에 선정된 동아리원들은 첨부된 활동가이드 참고하시어 기간 내 동아리 오리엔테이션 참석 및 카페 가입 후 가입인사 바랍니다.\n※ 아래 붉은 글씨로 된 내용 반드시 확인하고 꼭! 숙지하여 주시기 바랍니다.\n1. 팀 당 1명 이상 오리엔테이션 필참 (9/22(화)14:00, 15:00 2회 중 1회)\n- 오리엔테이션 참석 일정 설문: https://forms.gle/o5xmctKcAyY576kR7\n- 수업 등 공식적인 일정으로 참석 불가 시 위 구글 폼 내 증빙서류 제출 후 LMS 내 오리엔테이션 영상 필수 수강\n- 성남캠퍼스: 박애관 505호 하이브리드 강의실\n- 의정부캠퍼스: LMS 내 오리엔테이션 영상 필수 수강\n2. 네이버 카페 가입 후 가입인사 필수(기간 내 업로드 불가 시, 사유 불문 선정 취소)\n- 네이버 카페 주소 : cafe.naver.com/euctl\n- 가입 승인에 2~3일 소요되므로 미리 가입해야 합니다.\n- 가입인사 입력 기간 : ~10월 2일(금) 23:59 까지\n★3. 교육정보전산시스템(EIS)에서 비교과 프로그램 신청 여부 확인\n- 신청서 학번 오류 및 오기입 여부 확인되었는지 개별 확인 필수! ★\n★4. 개별 및 팀별 활동 중단 시 다음학기 지원할 수 없으며, 동아리 선정 후 중도포기시 활동지원금 환수 ★\n※ 문의: 031-740-7156 / euctl102@naver.com\n(근무시간 평일 9시~18시, 점심시간 12시~13시 제외)",
-  "sub": "일반 공지"
  },
  {
   "id": "innov-1327",
