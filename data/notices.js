@@ -1,6 +1,6 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-20T14:59:16.781Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":1},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":3},"acad":{"ok":true,"count":13},"lib":{"ok":true,"count":9}};
+window.CRAWLED_AT = "2026-12-21T03:45:45.686Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":1},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":6},"liberal":{"ok":true,"count":2},"acad":{"ok":true,"count":13},"lib":{"ok":true,"count":9}};
 window.CRAWLED = [
  {
   "id": "acad-1099",
@@ -1704,62 +1704,6 @@ window.CRAWLED = [
    }
   ],
   "sub": "학사"
- },
- {
-  "id": "aac-18",
-  "source": "official",
-  "board": "aac",
-  "host": "전공설계지원센터",
-  "title": "[EU있는 기록] 우수 활용 공모전 (~11/30(월) 까지 기간 연장)",
-  "posted": "2026-09-22",
-  "pinned": false,
-  "link": {
-   "url": "https://eulji.ac.kr/aac/index.html?menuno=7191",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "18",
-    "siteno": "183",
-    "no": "1936",
-    "page": "1",
-    "ztag": "rO0ABXQAMjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iMTkzNiIgc2tpbj0ibm90aWNlIj48L2NhbGw+"
-   }
-  },
-  "list": "https://eulji.ac.kr/aac/index.html?menuno=7191",
-  "text": "안녕하세요.\n전공설계지원센터에서 학업 및 경험을 우수하게 계획/실행/관리한 사례를 발굴 및 학내 공유하고자\n'[EU있는 기록] 우수 활용 공모전'을 개최합니다.\n여러분의 많은 참여 부탁드립니다.\n■ 주제: [EU있는 기록]을 통한 1) 학업 및 경험 관리, 2) E-포트폴리오 관리, 3) 독서 관리\n■ 대상: 전체 재학생\n■ 양식: 작성한 노션 링크\n■ 공모 부문\n1) 자기주도 학업 관리 (학업 계획 + 활동 기록)\n- 자신의 전공과 경험을 전략적으로 계획 및 이수하고 있는지 논리적으로 시각화한 사례\n- [EU있는 기록] 템플릿 '수강 계획' + '활동 실행' 메뉴 사용\n2) 미래 설계 E-포트폴리오 (전체 활용 + 디지털 이력서)\n- 템플릿의 모든 기능을 활용해 자기만의 고유한 브랜딩을 완성한 사례\n- [EU있는 기록] 템플릿 '포트폴리오' 메뉴 사용\n3) 독서관리 (독서관리 + 학술정보원 추천도서)\n- '독서 관리' 메뉴를 활용하여 자기만의 독서 활동을 기록한 사례\n- [EU있는 기록] '추천도서' + '독서 관리' 메뉴 사용\n- 해당 부문은 학술정보원 주관이며 별도로 심사 및 수상이 진행됩니다.\n■ 접수 기간: 2026.9.1.(화) ~ 11.1.(일)\n■ 접수 방법: 구글 폼 제출 (https://forms.gle/iQjZZv1BAQLnGkdZ6)\n※ 서약서 양식 첨부 파일 참고\n■ 수상 혜택\n1) 자기주도 학업 관리 / 미래 설계 E-포트폴리오\n- 최우수상(각 분야 1명): 상금 300,000원, 상장 수여\n- 우수상(각 분야 3명): 상금 200,000원, 상장 수여\n- 장려상(각 분야 10명): 상금 30,000원, 상장 수여\n※ 상금의 경우 장학금성이 아니며 실지급 됩니다.\n2) 독서 관리\n- 특별상(1명): 에어팟 4세대(학술정보원 특별 경품), 상장 수여\n자세한 사항은 노션 페이지에서 확인해주세요.\n[안내 페이지 바로 가기 ▶ https://elastic-hunter-cfa.notion.site/EU-3db224dc9feb80048505d1a671e69de0?pvs=74]\n※ 문의: 전공설계지원센터(031-740-7555)\n전 공 설 계 지 원 센 터 장",
-  "deadline": "2026-11-30",
-  "periods": [
-   {
-    "start": "2026-09-01",
-    "end": "2026-11-01"
-   }
-  ],
-  "sub": "공모전"
- },
- {
-  "id": "liberal-210",
-  "source": "official",
-  "board": "liberal",
-  "host": "교양학부",
-  "title": "2026학년도  EU호모 후마누스 프로그램 결과 발표",
-  "posted": "2026-09-22",
-  "pinned": false,
-  "link": {
-   "url": "https://liberal.eulji.ac.kr/?menuno=3273",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "210",
-    "siteno": "242",
-    "no": "871",
-    "page": "1",
-    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODcxIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
-   }
-  },
-  "list": "https://liberal.eulji.ac.kr/?menuno=3273",
-  "text": "안녕하세요.\n을지대학교 교양학부입니다.\n2026학년도 EU 호모 후마누스 프로그램 결과를 아래와 같이 발표합니다.\n시상내역\n학과\n학번\n이름\n시상금(원)\n최우수상(1건)\n임상병리학과(의정부)\n2025105031\n전○민\n200,000\n우수상(10건)\n응급구조학과\n2025147007\n김○리\n100,000\n장례산업전공\n2025139006\n권○현\n100,000\n간호학과(의정부)\n2023103084\n최○우\n100,000\n간호학과(성남)\n2025146037\n원○아\n100,000\n사회복지전공\n2025139070\n송○림\n100,000\n간호학과(성남)\n2025146062\n정○정\n100,000\n안경광학과\n2023145504\n신○수\n100,000\n사회복지전공\n2025139098\n임○연\n100,000\n응급구조학과\n2025147037\n채○우\n100,000\n레저산업전공\n2022154007\n김○진\n100,000\n※ 시상금은 2026년 10월 중으로 개별적으로 제출한 통장으로 입금될 예정 (125,000원 이상의 금액은 8.8% 원천징수 후 입금)\n※ 상장은 교양학부 사무실(을지관 201호)에서 방문 수령 가능합니다.",
-  "deadline": "2026-08-08",
-  "sub": "비교과·프로그램"
  },
  {
   "id": "innov-1327",
