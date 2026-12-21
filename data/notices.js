@@ -1,7 +1,30 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-21T03:45:45.686Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":1},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":6},"liberal":{"ok":true,"count":2},"acad":{"ok":true,"count":13},"lib":{"ok":true,"count":9}};
+window.CRAWLED_AT = "2026-12-21T18:27:08.655Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":1},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":6},"liberal":{"ok":true,"count":2},"acad":{"ok":false,"error":"HTTP 404","count":13},"lib":{"ok":true,"count":10}};
 window.CRAWLED = [
+ {
+  "id": "lib-NGRiMmU0MDJmQzYwMTFuYXk0ZUpuUDRGUlZpNjAxMkRBWA==",
+  "source": "official",
+  "board": "lib",
+  "host": "학술정보원",
+  "title": "2026-2학기 학위청구논문 심사 합격자 논문 제출 안내",
+  "posted": "2026-12-21",
+  "campus": "\"_tscCmtKeyNum_\"",
+  "pinned": false,
+  "link": {
+   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYXk0ZUpuUDRGUlZpNjAxMkRBWA%3D%3D",
+   "method": "GET"
+  },
+  "text": "2026-2학기 학위청구논문 심사 합격자 논문 제출 안내\n1. 학위논문 온라인 제출\n1) 제출일정 : 2026. 12. 23(수) ~ 2027. 1. 4(월)까지 업로드 및 승인 완료\n2) 제출방법\n① 대학원 홈페이지 메인화면에서 “학위논문제출” 클릭\n② 디콜렉션(http://eulji.dcollection.net/) 로그인(아이디:학번, 비밀번호:주민번호 뒷자리)\n③ 학위논문 온라인 입력 및 파일 제출\n④ 대학원에서 논문 검토\n⑤ 승인 또는 반려 통보 (SMS, 이메일 통보)\n⑥ 반려된 논문은 수정 후 다시 제출 하여야 함\n⑦ 학위논문 제출확인서 & 학위논문 저작권 이용동의서 출력 후 제본논문 제출 시 함께 제출\n2. 학위논문 표절검사결과 확인서 제출\n1) 제출마감 : 2026. 12. 21(월)까지 (결과보고서와 함께 제출, 미제출자는 제본 논문 제출 시 추가 제출)\n2) 제출방법\n① 학술정보원 홈페이지(http://lib.eulji.ac.kr) 접속\n② 메인페이지에서 Turnitin 배너 클릭\n③ Turnitin 이용메뉴얼(학생용) 참조하여 표절검사 실시(표절검사결과 20% 이내 권장)\n④ 검사 결과 페이지(전체 유사성 표시) & 디지털수령증 출력\n⑤ 학위논문 표절검사결과 확인서 작성(학생이 교육정보전산시스템에서 출력 후 Turnitin에서 검사한 유사성(%) 기재하고 지도교수 확인, 유사성 지표 20% 이상 시 지도교수 의견 반드시 작성)\n3. 제본논문(하드본) 제출\n1) 제출일정 : 2027. 1. 11(월)까지\n2) 제출처 : 의정부캠퍼스 학술정보원(일현관 1층)\n3) 제출방법\n① 승인된 최종 논문을 4부 제본(1부는 심사위원 전원 날인된 인준서 원본 포함하여 제본할 것)\n※ 반드시 온라인 제출 ‘승인 완료 후’ 인쇄본 제작할 것, 온라인 제출본과 내용 변경 절대 금지\n② 학술정보원(의정부)에 제출\n- 제본논문 4부(원본 1부 포함)\n※ 원본 : 인준서 원본을 포함하여 제본되었거나 직접 인준 도장(서명)을 받은 논문\n- 학위논문 제출확인서 1부.\n- 학위논문 저작권 이용동의서 1부.\n③ 대학원 교학과(의정부)에 제출\n- 학위논문 제출확인서 1부. (학술정보원에서 담당자 서명 받은 후 제출)\n- 연구윤리 준수확인서 1부. (교육정보전산시스템에서 출력)\n- 설문지(박사 2종, 석사 1종) : 홈페이지 통합공지 확인\n※ 비대면 제출 시(택배 등) 모든 제출 서류를 학술정보원으로 제출\n(11759 경기도 의정부시 동일로 712, 을지대학교 일현관 105호 학술정보원)",
+  "deadline": "2027-01-04",
+  "periods": [
+   {
+    "start": "2026-12-23",
+    "end": "2027-01-04"
+   }
+  ],
+  "sub": "일반 공지"
+ },
  {
   "id": "acad-1099",
   "source": "official",
