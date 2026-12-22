@@ -1,6 +1,6 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-22T05:20:18.622Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":1},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":2},"acad":{"ok":false,"error":"HTTP 404","count":13},"lib":{"ok":true,"count":10}};
+window.CRAWLED_AT = "2026-12-22T16:22:29.688Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":1},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":2},"acad":{"ok":false,"error":"HTTP 404","count":13},"lib":{"ok":true,"count":9}};
 window.CRAWLED = [
  {
   "id": "counsel-202",
@@ -103,23 +103,6 @@ window.CRAWLED = [
    }
   ],
   "sub": "학사"
- },
- {
-  "id": "lib-NGRiMmU0MDJmQzYwMTFuYXk0ZUxPVjRGUlZpNjAxMkRBWA==",
-  "source": "official",
-  "board": "lib",
-  "host": "학술정보원",
-  "title": "AI 연구 지원서비스 관련 시범 교육 안내",
-  "posted": "2026-12-17",
-  "campus": "\"_tscCmtKeyNum_\"",
-  "pinned": false,
-  "link": {
-   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYXk0ZUxPVjRGUlZpNjAxMkRBWA%3D%3D",
-   "method": "GET"
-  },
-  "text": "학술정보원에서는 AI 연구 지원서비스 도입을 위해 시범교육을 아래와 같이 온라인으로 진행합니다.\n현재 도입을 검토하고 있는 DBpia AI, Scinapse AI를 대상으로 이용 교육을 진행하오니 관심 있는 분들의 많은 참여 부탁드립니다.\n또한 DBpia AI, Scinapse AI 서비스를 직접 경험해보실 수 있게 시범서비스도 진행하고 있으니 많은 이용 바랍니다.\n- DBpia AI : https://ai.dbpia.co.kr/ko/search\n- Scinapse AI : https://ai.scinapse.io(~2027.2.28)\n- DBpia AI 이용 교육 신청(12/22 16시) : https://us06web.zoom.us/webinar/register/WN_5qTfXOOaQlWz8uzntzAMKw\n- Scinapse AI 이용 교육 신청(12/22 17시) : https://us06web.zoom.us/meeting/register/9-FJD2hjQ9KsJRIGunZitw\n첨부파일 :\nAI 연구 지원 서비스 시범 교육 안내.jpg [ 0.47528 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'\nDBpia AI_이용 교육 자료_261222.pdf [ 5.76121 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'\nScinapse_Scinapse AI_이용 교육 자료_261222.pdf [ 1.87574 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'",
-  "deadline": "2026-12-22",
-  "sub": "비교과·프로그램"
  },
  {
   "id": "lib-NGRiMmU0MDJmQzYwMTFuYXk0ZUtyVDRGUlZpNjAxMkRBWA==",
