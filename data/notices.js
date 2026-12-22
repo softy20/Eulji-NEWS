@@ -1,7 +1,55 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-21T18:27:08.655Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":1},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":6},"liberal":{"ok":true,"count":2},"acad":{"ok":false,"error":"HTTP 404","count":13},"lib":{"ok":true,"count":10}};
+window.CRAWLED_AT = "2026-12-22T05:20:18.622Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":1},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":2},"acad":{"ok":false,"error":"HTTP 404","count":13},"lib":{"ok":true,"count":10}};
 window.CRAWLED = [
+ {
+  "id": "counsel-202",
+  "source": "official",
+  "board": "counsel",
+  "host": "인권센터",
+  "title": "2026년 겨울방학 개인상담 및 심리검사 신청안내(카드뉴스)",
+  "posted": "2026-12-22",
+  "pinned": false,
+  "link": {
+   "url": "https://counsel.eulji.ac.kr/?menuno=4056",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "202",
+    "siteno": "286",
+    "no": "860",
+    "page": "1",
+    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODYwIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
+   }
+  },
+  "list": "https://counsel.eulji.ac.kr/?menuno=4056",
+  "text": "을지대학교 인권센터입니다.\n방학에도 인권센터의 문은 활짝 열려있습니다.\n방학에도 마음돌봄은 계속됩니다.\n겨울방학 중 개인상담 및 심리검사 신청방법을 안내드리니,\n마음건강을 챙기는 시간, 나를 더 잘 이해하는 시간으로 나의 방학을 채우세요!",
+  "sub": "일반 공지"
+ },
+ {
+  "id": "aac-25",
+  "source": "official",
+  "board": "aac",
+  "host": "전공설계지원센터",
+  "title": "[EU있는 기록] 우수 활용 공모전 결과 안내",
+  "posted": "2026-12-22",
+  "pinned": true,
+  "link": {
+   "url": "https://eulji.ac.kr/aac/index.html?menuno=7191",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "25",
+    "siteno": "183",
+    "no": "1936",
+    "page": "1",
+    "ztag": "rO0ABXQAMjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iMTkzNiIgc2tpbj0ibm90aWNlIj48L2NhbGw+"
+   }
+  },
+  "list": "https://eulji.ac.kr/aac/index.html?menuno=7191",
+  "text": "안녕하세요.\n전공설계지원센터에서 개최한 ‘[EU있는 기록] 우수 활용 공모전(노션)’에 참여해주셔서 진심으로 감사합니다.\n참가자 분들의 열정과 노력이 돋보였던 이번 공모전에서, 기쁜 소식을 전해드리게 되어 매우 기쁩니다.\n우수작 수상자로 선정된 학생들은 다음과 같습니다.\n1. 자기주도 학업 관리 / 미래 설계 E-포트폴리오\n2. 독서 관리\n수상 학생들에게는 시상 관련 안내를 별도로 드릴 예정이며, 다시 한 번 참여해주신 모든 분들게 감사드립니다.\n앞으로도 전공설계지원센터에서 시행되는 프로그램에 많은 관심과 참여 부탁드립니다.\n감사합니다.\n※ 문의: 031-740-7555 (전공설계지원센터)\n전 공 설 계 지 원 센 터 장",
+  "sub": "공모전"
+ },
  {
   "id": "lib-NGRiMmU0MDJmQzYwMTFuYXk0ZUpuUDRGUlZpNjAxMkRBWA==",
   "source": "official",
@@ -1226,30 +1274,6 @@ window.CRAWLED = [
   },
   "list": "https://counsel.eulji.ac.kr/?menuno=4056",
   "text": "(이미지 클릭시 영상으로 이동)\n안녕하세요 을지대학교 인권센터입니다.\n딥페이크 성범죄 예방을 위해 영상과 자료를 공유합니다.\n영상과 자료를 통해 딥페이크 성범죄 예방에 도움을 얻으시길 바랍니다.\n성 고충 신고 창구: gendereq@eulji.ac.kr",
-  "sub": "일반 공지"
- },
- {
-  "id": "counsel-191",
-  "source": "official",
-  "board": "counsel",
-  "host": "인권센터",
-  "title": "[인권센터] 폭력예방교육 Quiz 참여 2차 이벤트 안내 [종료]",
-  "posted": "2026-11-10",
-  "pinned": false,
-  "link": {
-   "url": "https://counsel.eulji.ac.kr/?menuno=4056",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "191",
-    "siteno": "286",
-    "no": "860",
-    "page": "1",
-    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODYwIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
-   }
-  },
-  "list": "https://counsel.eulji.ac.kr/?menuno=4056",
-  "text": "[이벤트] Quiz 참여하고 기프티콘 받자!\n2026년에 폭력예방교육을 참여했다면? 을지대학교 재학생 누구나 참여 가능!\n참여기간 : 12.14.(월)까지\n참여대상 : 전체 재학생(성남 + 의정부 + 대전캠퍼스 재학생 및 대학원생)\n**2026년에 폭력예방교육을 수강한 재학생을 대상으로 진행되는 퀴즈 참여 이벤트입니다**\n*참여자 중 추첨(200명)을 통해 기프티콘을 드려요!*\nG-class 교육 수강 방법이 알고 싶다면? (클릭)\n(대전캠퍼스는 LMS에서 교육을 수강할 수 있습니다)\n문의: 031-740-7541 / 인권센터 카카오톡 채널\n참여링크: https://forms.gle/5dsyi3bhFEcfDqMT9",
   "sub": "일반 공지"
  },
  {
