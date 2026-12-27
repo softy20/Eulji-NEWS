@@ -1,6 +1,6 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-26T15:25:47.345Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":10},"ctl":{"ok":true,"count":1},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":2},"acad":{"ok":false,"error":"HTTP 404","count":13},"lib":{"ok":true,"count":8}};
+window.CRAWLED_AT = "2026-12-27T04:00:12.445Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":9},"ctl":{"ok":true,"count":1},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":2},"acad":{"ok":false,"error":"HTTP 404","count":13},"lib":{"ok":true,"count":8}};
 window.CRAWLED = [
  {
   "id": "counsel-202",
@@ -1662,31 +1662,6 @@ window.CRAWLED = [
    }
   ],
   "sub": "장학·지원"
- },
- {
-  "id": "job-671",
-  "source": "official",
-  "board": "job",
-  "host": "진로취창업센터",
-  "title": "[성남시]「2026년 경계선지능인 평생교육 지원사업」(~9/29)",
-  "posted": "2026-09-28",
-  "pinned": false,
-  "link": {
-   "url": "https://job.eulji.ac.kr/index.html?menuno=4371",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "671",
-    "siteno": "285",
-    "no": "1173",
-    "page": "1",
-    "ztag": "rO0ABXQAMjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iMTE3MyIgc2tpbj0ibm90aWNlIj48L2NhbGw+"
-   }
-  },
-  "list": "https://job.eulji.ac.kr/index.html?menuno=4371",
-  "text": "□ 사업개요\n가. 모집기간: 2026. 9. 29.(화)까지\n나. 모집규모: 10명(19 ~ 34세 경계선지능인청년)\n- 1순위: 성남시 거주하는 청년(성남시 주민등록지)\n- 2순위: 성남시에서 활동하는 청년(성남시 학업, 일, 프로그램 참여자)\n다. 지원내용: 생활 및 관계 연습을 통한 경계선지능인 청년 자립역량 강화 교육\n라. 접수방법: 온라인신청(평생학습포털 ‘배움숲’및 일하는학교 홈페이지)\n- 포스터 내 참여신청 큐알 코드 접속\n마. 문 의 처: 일하는 학교(031-753-6584)",
-  "deadline": "2026-09-29",
-  "sub": "비교과·프로그램"
  },
  {
   "id": "acad-1086",
