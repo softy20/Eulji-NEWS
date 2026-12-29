@@ -1,7 +1,23 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-28T19:37:48.475Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":9},"ctl":{"ok":true,"count":1},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":2},"acad":{"ok":false,"error":"HTTP 404","count":13},"lib":{"ok":true,"count":8}};
+window.CRAWLED_AT = "2026-12-29T05:44:14.639Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":9},"ctl":{"ok":true,"count":1},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":2},"acad":{"ok":false,"error":"HTTP 404","count":13},"lib":{"ok":true,"count":9}};
 window.CRAWLED = [
+ {
+  "id": "lib-NGRiMmU0MDJmQzYwMTFuYXk0ZUtLUjRGUlZpNjAxMkRBWA==",
+  "source": "official",
+  "board": "lib",
+  "host": "학술정보원",
+  "title": "SpringerNature 사이버보안 사고로 인한 자료 이용 제한 안내",
+  "posted": "2026-12-29",
+  "campus": "\"_tscCmtKeyNum_\"",
+  "pinned": false,
+  "link": {
+   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYXk0ZUtLUjRGUlZpNjAxMkRBWA%3D%3D",
+   "method": "GET"
+  },
+  "text": "학술정보원 구독 학술자원 SpringerNature 출판사의 사이버 보안 사고 발생으로 인해 보안상의 이유로 조사 기간 동안 일부 시스템의 사용을 선제적으로 중단하였습니다.\n현재까지 고객 데이터 유출은 확인되지 않았으며, 출판사 사이버 보안팀의 조사가 완료되는 대로 시스템을 복구할 예정이오니 일시적인 원문 열람 및 사이트 이용 중단에 양해를 부탁드립니다.\n1. 사이버 보안 사고 발생 일시 : 2026년 12월 27일(일) ~\n※ 시스템 복구가 완료되는 대로 다시 공지해 드리겠습니다.\n2. 이용 중단 대상 자료 : Springer eJournals\n첨부파일 :\nSpringerNature 이용 제한 안내.jpg [ 0.12210 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'",
+  "sub": "일반 공지"
+ },
  {
   "id": "counsel-202",
   "source": "official",
@@ -820,30 +836,6 @@ window.CRAWLED = [
   "sub": "학사"
  },
  {
-  "id": "job-679",
-  "source": "official",
-  "board": "job",
-  "host": "진로취창업센터",
-  "title": "[성남시] 2026 성남시 채용박람회(12/10)",
-  "posted": "2026-11-30",
-  "pinned": true,
-  "link": {
-   "url": "https://job.eulji.ac.kr/index.html?menuno=4371",
-   "method": "POST",
-   "fields": {
-    "act": "view",
-    "bbsno": "679",
-    "siteno": "285",
-    "no": "1173",
-    "page": "1",
-    "ztag": "rO0ABXQAMjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iMTE3MyIgc2tpbj0ibm90aWNlIj48L2NhbGw+"
-   }
-  },
-  "list": "https://job.eulji.ac.kr/index.html?menuno=4371",
-  "text": "- 일하는 기쁨, 함께 만드는 내일 -\n2026 성남시 채용박람회\n○ (일시) 2026. 12. 10.(목) 14:00~16:00\n○ (장소) 정자동 킨스타워 7층 대강당\n○ (대상) 취업을 희망하는 구직자 누구나(전계층 대상)\n○ (내용) 1:1 채용면접(20개 기업, 94명 채용 예정), 현직자멘토링(4개 분야), 부대행사 등\n○ (문의) 성남시일자리센터(☎ 031-729-4417, 4419)",
-  "sub": "비교과·프로그램"
- },
- {
   "id": "job-678",
   "source": "official",
   "board": "job",
@@ -865,6 +857,30 @@ window.CRAWLED = [
   },
   "list": "https://job.eulji.ac.kr/index.html?menuno=4371",
   "text": "2026 EU 취업박람회’ 성료, 학생 800여 명·기업 29곳 참여\n- 채용 면접·직무 탐색부터 AI 면접 체험·취업 컨설팅까지\n- 2026 을지대학교 EU 취업박람회가 성황리에 마무리됐다.\n을지대학교(총장 홍성희)는 지난 25일 성남캠퍼스 지천관에서 ‘2026 EU 취업박람회’를 개최했다고 26일 밝혔다.\n이번 박람회에는 재학생과 졸업생 800여 명, 29개 기업‧기관 관계자 70여 명이 참여했다.\n박람회는 ▲기업채용존 ▲직무탐색존 ▲공공기관존 ▲취업지원존 ▲이벤트존 등 5개 구역으로 운영됐다. 또한 학생들을 위한 취업 컨설팅도 함께 진행됐다.\n기업채용존에서는 기업 관계자와 학생 간 사전 면접을 중심으로 채용 전형과 직무별 역량에 대한 상담이 진행됐다.\n직무탐색존에서는 학생들이 관심 분야의 직무 정보를 살펴볼 수 있도록 했으며, 공공기관존과 취업지원존에서는 각각 공공기관 채용 정보와 구직 지원 프로그램을 안내했다.\n이벤트존에서는 입사 지원용 증명사진 촬영, AI 면접 솔루션 ‘뷰인터’ 체험, 퍼스널컬러 1대1 진단을 진행했다. 학생들은 AI 면접에서 답변을 연습하고, 퍼스널컬러 진단을 통해 면접 복장에 활용할 수 있는 색상을 확인했다.\n한승진 을지대학교 학생처장은 “이번 박람회는 학생들이 기업 관계자와 사전 면접을 진행하고, 채용 전형과 직무에 필요한 역량을 직접 물으며 취업 준비 방향을 구체화하는 자리였다”며 “앞으로도 기업과 협력해 학생들이 관심 직무를 탐색하고 실제 채용까지 연결될 수 있도록 맞춤형 취업 지원을 강화하겠다”고 말했다./장동천 기자\nNEWS25: http://www.news25.co.kr/2024/bbs/board.php?bo_table=news05&wr_id=2089\nCNB NEWS: https://www.cnbnews.com/news/articleView.html?idxno=1025580\nhttps://www.cnbnews.com/news/articleView.html?idxno=1025574",
+  "sub": "비교과·프로그램"
+ },
+ {
+  "id": "job-679",
+  "source": "official",
+  "board": "job",
+  "host": "진로취창업센터",
+  "title": "[성남시] 2026 성남시 채용박람회(12/10)",
+  "posted": "2026-11-30",
+  "pinned": false,
+  "link": {
+   "url": "https://job.eulji.ac.kr/index.html?menuno=4371",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "679",
+    "siteno": "285",
+    "no": "1173",
+    "page": "1",
+    "ztag": "rO0ABXQAMjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iMTE3MyIgc2tpbj0ibm90aWNlIj48L2NhbGw+"
+   }
+  },
+  "list": "https://job.eulji.ac.kr/index.html?menuno=4371",
+  "text": "- 일하는 기쁨, 함께 만드는 내일 -\n2026 성남시 채용박람회\n○ (일시) 2026. 12. 10.(목) 14:00~16:00\n○ (장소) 정자동 킨스타워 7층 대강당\n○ (대상) 취업을 희망하는 구직자 누구나(전계층 대상)\n○ (내용) 1:1 채용면접(20개 기업, 94명 채용 예정), 현직자멘토링(4개 분야), 부대행사 등\n○ (문의) 성남시일자리센터(☎ 031-729-4417, 4419)",
   "sub": "비교과·프로그램"
  },
  {
@@ -1463,7 +1479,7 @@ window.CRAWLED = [
   "host": "진로취창업센터",
   "title": "[성남시]「청년 면접준비 지원사업」안내",
   "posted": "2026-10-19",
-  "pinned": true,
+  "pinned": false,
   "link": {
    "url": "https://job.eulji.ac.kr/index.html?menuno=4371",
    "method": "POST",
