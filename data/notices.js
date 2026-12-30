@@ -1,6 +1,6 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-30T04:44:36.506Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":9},"ctl":{"ok":true,"count":1},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":2},"acad":{"ok":false,"error":"HTTP 404","count":13},"lib":{"ok":true,"count":9}};
+window.CRAWLED_AT = "2026-12-30T16:42:51.376Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":9},"ctl":{"ok":true,"count":1},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":2},"acad":{"ok":false,"error":"HTTP 404","count":13},"lib":{"ok":true,"count":8}};
 window.CRAWLED = [
  {
   "id": "lib-NGRiMmU0MDJmQzYwMTFuYXk0ZUtLUjRGUlZpNjAxMkRBWA==",
@@ -391,22 +391,6 @@ window.CRAWLED = [
   "list": "https://liberal.eulji.ac.kr/?menuno=3273",
   "text": "안녕하세요.\n을지대학교 교양학부 입니다.\n을지대학교 대학혁신지원사업단과 교양학부가 주관한 '제13회 EU교양교과목 제안대회'에 보여주신 재학생 여러분의 뜨거운 관심과 성원에 감사드리며, 아래와 같이 결과를 발표합니다.\n2. 시상식 및 시상금 안내 : 추후 학과를 통해 안내 예정(팀 수상자는 대표자1명 상장발급)",
   "sub": "공모전"
- },
- {
-  "id": "lib-NGRiMmU0MDJmQzYwMTFuYXk0ZUlqTDRGUlZpNjAxMkRBWA==",
-  "source": "official",
-  "board": "lib",
-  "host": "학술정보원",
-  "title": "DBpia 12월 온라인 교육 안내(학업 역량 강화 교육)",
-  "posted": "2026-12-08",
-  "campus": "\"_tscCmtKeyNum_\"",
-  "pinned": false,
-  "link": {
-   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYXk0ZUlqTDRGUlZpNjAxMkRBWA%3D%3D",
-   "method": "GET"
-  },
-  "text": "누리미디어에서 DBPIA 12월 온라인 교육으로 '방학 맞이 학업 역량 강화 교육'을 아래와 같이 진행하오니 많은 관심과 참여 부탁드립니다.\n※ 본 교육은 누리미디어(DBPIA)에서 주최하는 것으로 관련 문의는 포스터 하단 교육 문의 이메일로 연락주시기 바랍니다.\n※ 교육 신청은 포스터의 교육 일정별 QR 코드로 신청페이지에 접속하셔서 직접 신청해주세요.\n첨부파일 :\nDBpia 12월 온라인 교육_02.png [ 1.30123 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'",
-  "sub": "비교과·프로그램"
  },
  {
   "id": "lib-NGRiMmU0MDJmQzYwMTFuYjY0ZU16YjRGUlZpNjAxMkRBZg==",
