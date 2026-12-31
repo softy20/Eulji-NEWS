@@ -1,6 +1,6 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2026-12-31T04:50:06.232Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":9},"ctl":{"ok":true,"count":1},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":2},"acad":{"ok":false,"error":"HTTP 404","count":13},"lib":{"ok":true,"count":8}};
+window.CRAWLED_AT = "2026-12-31T16:54:54.278Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":9},"ctl":{"ok":true,"count":1},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":2},"acad":{"ok":false,"error":"HTTP 404","count":13},"lib":{"ok":true,"count":6}};
 window.CRAWLED = [
  {
   "id": "lib-NGRiMmU0MDJmQzYwMTFuYXk0ZUtLUjRGUlZpNjAxMkRBWA==",
@@ -391,44 +391,6 @@ window.CRAWLED = [
   "list": "https://liberal.eulji.ac.kr/?menuno=3273",
   "text": "안녕하세요.\n을지대학교 교양학부 입니다.\n을지대학교 대학혁신지원사업단과 교양학부가 주관한 '제13회 EU교양교과목 제안대회'에 보여주신 재학생 여러분의 뜨거운 관심과 성원에 감사드리며, 아래와 같이 결과를 발표합니다.\n2. 시상식 및 시상금 안내 : 추후 학과를 통해 안내 예정(팀 수상자는 대표자1명 상장발급)",
   "sub": "공모전"
- },
- {
-  "id": "lib-NGRiMmU0MDJmQzYwMTFuYjY0ZU16YjRGUlZpNjAxMkRBZg==",
-  "source": "official",
-  "board": "lib",
-  "host": "학술정보원",
-  "title": "AccessMedicine 시범서비스 안내",
-  "posted": "2026-12-08",
-  "campus": "\"_tscCmtKeyNum_\"",
-  "pinned": false,
-  "link": {
-   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYjY0ZU16YjRGUlZpNjAxMkRBZg%3D%3D",
-   "method": "GET"
-  },
-  "text": "학술정보원에서는 AccessMedicine 시범서비스를 아래와 같이 1개월간 진행하오니 많은 관심과 이용 바랍니다.\n1. AccessMedicine 서비스 내용\n- McGraw Hill 에서 출판되는 의생명과학 200종 이상의 단행본 원문 제공\n(Harrison’s Principles of Internal Medicine 포함 의학 교과서 최신판 제공)\n- 약물 정보, 멀티미디어 자료, 주제별 임상 사례, 환자 교육자료 등의 정보 포함\n2. 시범서비스 기간 : 2026. 12. 1(화) ~ 12. 31(목) (1개월)\n3. 접속 URL : https://accessmedicine.mhmedical.com\n4. 이용가이드 : 첨부파일 확인\n첨부파일 :\nAccessMedicine_User Guide_2026.pdf [ 21.73023 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'\n[KR]ACM_flyer_1.jpg [ 0.17974 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'",
-  "periods": [
-   {
-    "start": "2026-12-01",
-    "end": "2026-12-31"
-   }
-  ],
-  "sub": "일반 공지"
- },
- {
-  "id": "lib-NGRiMmU0MDJmQzYwMTFuYjY0ZUtLUjRGUlZpNjAxMkRBZg==",
-  "source": "official",
-  "board": "lib",
-  "host": "학술정보원",
-  "title": "2026학년도 2학기 EU-Reader 어워즈 수상자 안내",
-  "posted": "2026-12-08",
-  "campus": "\"_tscCmtKeyNum_\"",
-  "pinned": false,
-  "link": {
-   "url": "https://lib.eulji.ac.kr/eul/community/view.csp?sccode=eulnotice&scKey=NGRiMmU0MDJmQzYwMTFuYjY0ZUtLUjRGUlZpNjAxMkRBZg%3D%3D",
-   "method": "GET"
-  },
-  "text": "2026학년도 2학기 EU &ndash; Reader 어워즈 수상자 안내\n✦ 시상 일정은 개별 통지 예정입니다.\n✦ 만족도 조사 미참여 시 시상 대상 제외\n만족도 조사 바로가기\n첨부파일 :\n26-2 어워즈.jpg [ 0.20541 MB ]\n| [다운로드] - 마우스 오른쪽 클릭 후 '다른 이름으로 대상 저장'",
-  "sub": "일반 공지"
  },
  {
   "id": "acad-1096",
