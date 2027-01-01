@@ -1,7 +1,31 @@
 // 자동 생성 파일 — node crawler/crawl.mjs 로 갱신해요. 직접 고치지 마세요.
-window.CRAWLED_AT = "2027-01-01T05:06:58.150Z";
-window.CRAWL_STATUS = {"job":{"ok":true,"count":9},"ctl":{"ok":true,"count":1},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":2},"acad":{"ok":false,"error":"HTTP 404","count":13},"lib":{"ok":true,"count":6}};
+window.CRAWLED_AT = "2027-01-01T17:00:45.726Z";
+window.CRAWL_STATUS = {"job":{"ok":true,"count":9},"ctl":{"ok":true,"count":1},"intl":{"ok":true,"count":5},"counsel":{"ok":true,"count":13},"innov":{"ok":false,"error":"HTTP 404","count":9},"aac":{"ok":true,"count":7},"liberal":{"ok":true,"count":3},"acad":{"ok":false,"error":"HTTP 404","count":13},"lib":{"ok":true,"count":6}};
 window.CRAWLED = [
+ {
+  "id": "liberal-215",
+  "source": "official",
+  "board": "liberal",
+  "host": "교양학부",
+  "title": "2026학년도 2학기 오거서Ⅱ 정독상 수상 결과 안내",
+  "posted": "2027-01-01",
+  "pinned": false,
+  "link": {
+   "url": "https://liberal.eulji.ac.kr/?menuno=3273",
+   "method": "POST",
+   "fields": {
+    "act": "view",
+    "bbsno": "215",
+    "siteno": "242",
+    "no": "871",
+    "page": "1",
+    "ztag": "rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iODcxIiBza2luPSJub3RpY2UiPjwvY2FsbD4="
+   }
+  },
+  "list": "https://liberal.eulji.ac.kr/?menuno=3273",
+  "text": "안녕하세요.\n을지대학교 교양학부입니다.\n2026학년도 2학기 오거서Ⅱ 정독상 수상자를 아래와 같이 안내드립니다.\n구분\n학과\n학번\n이름\n1\n간호학과(성남)\n2024146XXX\n임O민\n2\n간호학과(성남)\n2025146XXX\n금O은\n3\n간호학과(성남)\n2025146XXX\n장O진\n4\n간호학과(의정부)\n2023103XXX\n최O우\n5\n간호학과(의정부)\n2025103XXX\n이O희\n6\n물리치료학과\n2024145XXX\n최O주\n7\n물리치료학과\n2025143XXX\n김O수\n8\n물리치료학과\n2025143XXX\n신O우\n9\n안경광학과\n2023145XXX\n오O준\n10\n안경광학과\n2025145XXX\n박O원\n11\n임상병리학과(성남)\n2025141XXX\n송O린\n12\n임상병리학과(성남)\n2025141XXX\n이O현\n13\n임상병리학과(성남)\n2025141XXX\n이O진\n14\n임상병리학과(의정부)\n2025105XXX\n김O나\n15\n임상병리학과(의정부)\n2025105XXX\n임O별\n16\n뷰티아트전공\n2025139XXX\n고O진\n17\n시각디자인전공\n2025139XXX\n이O별\n18\n시각디자인전공\n2025139XXX\n이O안\n19\n빅데이터인공지능전공\n2023162XXX\n김O수\n20\n빅데이터인공지능전공\n2023162XXX\n김O한\n21\n빅데이터인공지능전공\n2023162XXX\n이O상\n22\n응급구조학과\n2025147XXX\n이O석\n23\n응급구조학과\n2025147XXX\n장O서\n24\n치위생학과\n2025144XXX\n김O리\n25\n치위생학과\n2025144XXX\n김O아\n26\n치위생학과\n2025144XXX\n박O영\n27\n의료경영학과\n2025134XXX\n김O지\n28\n의료경영학과\n2025134XXX\n채O수\n29\n식품생명공학전공\n2024131XXX\n김O산\n30\n식품생명공학전공\n2025138XXX\n이O진\n31\n식품영양전공\n2025138XXX\n성O정\n32\n식품영양전공\n2025138XXX\n최O진\n33\n안전공학전공\n2023181XXX\n김O성\n34\n의료공학전공\n2023148XXX\n강O원\n35\n의료공학전공\n2023148XXX\n이O찬\n36\n화장품과학전공\n2025138XXX\n김O연\n37\n화장품과학전공\n2025138XXX\n김O아\n38\n사회복지전공\n2023152XXX\n감O준\n39\n사회복지전공\n2025139XXX\n김O서\n40\n아동청소년상담전공\n2025135XXX\n임O주\n41\n장례산업전공\n2025135XXX\n이O민\n42\n장례산업전공\n2025135XXX\n홍O민\n43\n레저산업전공\n2023154XXX\n배O민\n44\n스포츠아웃도어학과\n2023154XXX\n임O준\n45\n중독상담전공\n2024133XXX\n차O리\n46\n첨단학부\n2025136XXX\n이O원",
+  "sub": "일반 공지"
+ },
  {
   "id": "lib-NGRiMmU0MDJmQzYwMTFuYXk0ZUtLUjRGUlZpNjAxMkRBWA==",
   "source": "official",
